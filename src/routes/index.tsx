@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import fayazUrl from "@/assets/fayaz.png";
 import { motion, Variants } from "framer-motion";
+import { useState } from "react";
 import {
   Eye,
   Brain,
@@ -158,6 +159,28 @@ const testimonials: Array<{
   { title: "Press Highlight Poster", body: "Media appreciation poster showcasing AI innovation impact led by student Fayaz PM.", type: "poster", image: "https://i.ibb.co/CpFWM03K/Whats-App-Image-2025-06-19-at-1-08-27-PM.jpg", href: "https://ibb.co/DPnL8KHf" },
 ];
 
+const blogs = [
+  { title: "The Evolution of Large Language Models in 2025", summary: "How LLMs have transitioned from general-purpose assistants to specialized enterprise tools.", date: "Oct 12, 2025", tag: "LLMs", image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "Securing AI Agents Against Prompt Injection", summary: "A deep dive into mitigating prompt injection attacks in autonomous AI workflows.", date: "Sep 28, 2025", tag: "Cybersecurity", image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "Real-time Object Detection with YOLOv11", summary: "Performance benchmarks and edge deployment strategies for the latest YOLO architecture.", date: "Sep 15, 2025", tag: "Computer Vision", image: "https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "Building RAG Systems That Actually Work", summary: "Overcoming hallucination and improving retrieval accuracy in enterprise RAG pipelines.", date: "Aug 30, 2025", tag: "Generative AI", image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "The Role of AI in Modern SOC Operations", summary: "How AI playbooks are drastically reducing incident response times in security operations.", date: "Aug 14, 2025", tag: "Security AI", image: "https://images.unsplash.com/photo-1510511459019-5d0197411ed6?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "Automated Document Parsing with Gemini 2.0", summary: "Extracting structured JSON from unstructured PDFs and images using multimodal models.", date: "Jul 22, 2025", tag: "Document AI", image: "https://images.unsplash.com/photo-1568227451191-5323498877bc?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "Deploying AI Models on the Edge", summary: "Challenges and solutions for running complex models on STM32 and Raspberry Pi.", date: "Jul 05, 2025", tag: "Edge AI", image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "Voice Cloning Ethics and Detection", summary: "Analyzing the rapid progression of TTS models and the tools needed to detect audio deepfakes.", date: "Jun 19, 2025", tag: "Speech AI", image: "https://images.unsplash.com/photo-1589254065878-42c9da997008?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "Why Python Remains the King of AI", summary: "Exploring the Python ecosystem's dominance and the rise of fast alternatives like Rust.", date: "Jun 02, 2025", tag: "Software Engineering", image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "Zero-Trust Architecture in the Age of AI", summary: "Integrating AI-driven anomaly detection into zero-trust network frameworks.", date: "May 20, 2025", tag: "Cybersecurity", image: "https://images.unsplash.com/photo-1614064641913-6b71a2131922?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "Fine-Tuning Open Source LLMs via LoRA", summary: "A practical guide to efficient model adaptation using Low-Rank Adaptation.", date: "May 08, 2025", tag: "LLMs", image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "AI-Powered Accessibility Tools", summary: "How generative AI is breaking down barriers for visually and hearing-impaired users.", date: "Apr 25, 2025", tag: "Assistive AI", image: "https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "Mastering LangChain for Complex Workflows", summary: "Orchestrating multi-agent systems and custom tools with LangChain and LangGraph.", date: "Apr 11, 2025", tag: "AI Agents", image: "https://images.unsplash.com/photo-1674027444485-cec3da58eef4?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "The Threat of Adversarial Machine Learning", summary: "Understanding how attackers manipulate model inputs to force incorrect predictions.", date: "Mar 29, 2025", tag: "Security AI", image: "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "Scaling FastAPI for AI Microservices", summary: "Best practices for asynchronous endpoints, batching, and deploying AI models in production.", date: "Mar 15, 2025", tag: "Backend", image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "Multimodal AI: Beyond Text", summary: "The shift towards models that seamlessly process text, audio, images, and video simultaneously.", date: "Feb 28, 2025", tag: "Research", image: "https://images.unsplash.com/photo-1682687220742-aba13b6e50ba?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "Protecting PII with NLP Models", summary: "Using Named Entity Recognition to automatically redact sensitive information in enterprise chat apps.", date: "Feb 10, 2025", tag: "NLP", image: "https://images.unsplash.com/photo-1507146153580-69a1fe6d8aa1?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "From Analytics to Predictive AI", summary: "Transitioning traditional BI dashboards into proactive, AI-driven forecasting engines.", date: "Jan 22, 2025", tag: "Data Science", image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "The Economics of API-Driven AI", summary: "Cost analysis and optimization strategies when relying on OpenAI and Anthropic APIs.", date: "Jan 05, 2025", tag: "Strategy", image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=800", href: "#" },
+  { title: "My Journey Building 'AI Shieldware'", summary: "Lessons learned from building and launching an AI-powered personal safety app on the Play Store.", date: "Dec 18, 2024", tag: "Founder Story", image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800", href: "#" }
+];
 
 const certs = [
   { name: "AI Security & Governance", org: "Google", year: "2025" },
@@ -328,6 +351,7 @@ function Portfolio() {
       <Experience />
       <Expertise />
       <Projects />
+      <BlogsSection />
       <Testimonials />
       <Certs />
       <Contact />
@@ -349,6 +373,7 @@ function Nav() {
           <a href="#work" className="hover:text-foreground transition">Work</a>
           <a href="#expertise" className="hover:text-foreground transition">Expertise</a>
           <a href="#projects" className="hover:text-foreground transition">Projects</a>
+          <a href="#blog" className="hover:text-foreground transition">Blog</a>
           <a href="#press" className="hover:text-foreground transition">Press</a>
           <a href="#certs" className="hover:text-foreground transition">Certs</a>
           <a href="#contact" className="hover:text-foreground transition">Contact</a>
@@ -373,13 +398,13 @@ function Hero() {
           className="md:col-span-7 z-10"
         >
           <motion.div variants={fadeInUp} className="text-3xl md:text-5xl font-bold text-foreground mb-4">
-            The AI Architect
+            Fayaz P M
           </motion.div>
           <motion.h1 variants={fadeInUp} className="text-6xl md:text-8xl lg:text-[7rem] font-bold leading-[1.05] tracking-tight">
             <span className="bg-gradient-to-r from-green-400 to-yellow-400 bg-clip-text text-transparent">Building the</span><br/>
             <span className="bg-gradient-to-r from-green-400 to-yellow-400 bg-clip-text text-transparent">Future's</span><br/>
-            <span className="text-foreground">Smartest</span><br/>
-            <span className="text-foreground">Systems.</span>
+            <span className="text-foreground">Smartest AI &</span><br/>
+            <span className="text-foreground">Secure Systems.</span>
           </motion.h1>
           <motion.p variants={fadeInUp} className="mt-8 text-xl md:text-2xl text-muted-foreground max-w-xl">
             Brilliant in AI. Relentless in Impact.
@@ -605,10 +630,67 @@ function Projects() {
   );
 }
 
+function BlogsSection() {
+  const [showAll, setShowAll] = useState(false);
+  const displayedBlogs = showAll ? blogs : blogs.slice(0, 6);
+
+  return (
+    <section id="blog" className="max-w-7xl mx-auto px-6 py-24 md:py-32 overflow-hidden">
+      <SectionHeader kicker="05 — AI BLOG" title="Insights, research, and technical deep dives." />
+      <motion.div 
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.1 }}
+        variants={staggerContainer}
+        className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
+      >
+        {displayedBlogs.map((b) => (
+          <motion.article variants={fadeInUp} key={b.title} className="group flex flex-col relative rounded-xl border border-border bg-surface/60 hover:border-primary hover:-translate-y-1 transition-all duration-300 overflow-hidden">
+            <a href={b.href} target="_blank" rel="noreferrer" className="relative aspect-[16/9] w-full overflow-hidden border-b border-border block">
+              <img src={b.image} alt={b.title} className="absolute inset-0 size-full object-cover group-hover:scale-105 transition duration-500" />
+            </a>
+            <div className="p-6 flex flex-col flex-1">
+              <div className="flex items-start justify-between mb-4">
+                <div className="font-mono text-[10px] text-primary uppercase tracking-wider">{b.tag}</div>
+                <div className="font-mono text-[10px] text-muted-foreground">{b.date}</div>
+              </div>
+              <h3 className="text-xl font-semibold mb-2">{b.title}</h3>
+              <p className="text-sm text-muted-foreground mb-5 leading-relaxed">{b.summary}</p>
+              
+              <div className="mt-auto">
+                <a href={b.href} target="_blank" rel="noreferrer" className="text-primary font-medium text-sm hover:underline transition">
+                  Read Article →
+                </a>
+              </div>
+            </div>
+          </motion.article>
+        ))}
+      </motion.div>
+      
+      {!showAll && (
+        <motion.div 
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          variants={fadeInUp}
+          className="mt-12 flex justify-center"
+        >
+          <button 
+            onClick={() => setShowAll(true)}
+            className="px-6 py-3 rounded-full border border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-colors font-medium text-sm"
+          >
+            Load More Articles
+          </button>
+        </motion.div>
+      )}
+    </section>
+  );
+}
+
 function Testimonials() {
   return (
     <section id="press" className="max-w-7xl mx-auto px-6 py-24 md:py-32 overflow-hidden">
-      <SectionHeader kicker="05 — PRESS & TESTIMONIALS" title="What media and the community say." />
+      <SectionHeader kicker="06 — PRESS & TESTIMONIALS" title="What media and the community say." />
       <motion.div 
         initial="hidden"
         whileInView="visible"
@@ -672,7 +754,7 @@ function Testimonials() {
 function Certs() {
   return (
     <section id="certs" className="max-w-7xl mx-auto px-6 py-24 md:py-32 overflow-hidden">
-      <SectionHeader kicker="06 — CERTIFICATIONS" title="Continually learning, formally and otherwise." />
+      <SectionHeader kicker="07 — CERTIFICATIONS" title="Continually learning, formally and otherwise." />
       <motion.div 
         initial="hidden"
         whileInView="visible"
@@ -724,7 +806,7 @@ function Contact() {
         <div className="absolute -top-20 -right-20 size-80 rounded-full bg-primary/20 blur-3xl" />
         <div className="absolute -bottom-20 -left-20 size-80 rounded-full bg-accent/15 blur-3xl" />
         <div className="relative">
-          <div className="font-mono text-xs text-primary mb-4">07 — CONTACT</div>
+          <div className="font-mono text-xs text-primary mb-4">08 — CONTACT</div>
           <h2 className="text-4xl md:text-6xl font-bold tracking-tight max-w-3xl text-balance">
             Got an AI or security problem worth solving? <span className="text-gradient">Let's talk.</span>
           </h2>
