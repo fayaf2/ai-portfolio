@@ -95,22 +95,22 @@ const experience = [
 ];
 
 const projects = [
-  { name: "AI Shieldware", tag: "Live on Play Store", desc: "Android safety app with real-time AI alerts, voice commands, object detection and threat defence.", stack: ["Android", "Kotlin", "Flask", "Firebase", "Twilio", "OpenCV"], href: "https://play.google.com/store" },
-  { name: "AI Document Parsing System", tag: "Enterprise", desc: "Extracts structured data from unstructured DOC/DOCX reports — images, vulnerabilities, metadata.", stack: ["Python", "Flask", "python-docx", "PyWin32", "OpenAI"], href: "#" },
-  { name: "AI Doc Chat", tag: "RAG", desc: "Upload documents and chat with them. Precise answers grounded in your own files.", stack: ["Python", "LangChain", "OpenAI", "Streamlit"], href: "#" },
-  { name: "AI Image Generator", tag: "Web", desc: "Text-to-image tool wrapped in a clean web UI on top of DALL·E and Stable Diffusion.", stack: ["Python", "Flask", "OpenAI", "JS"], href: "#" },
-  { name: "Voice Assistant EVA", tag: "Desktop", desc: "A natural-language desktop assistant that understands and acts on smart commands.", stack: ["Python", "SpeechRecognition", "TTS"], href: "#" },
-  { name: "Helping Mode + YOLO", tag: "Vision", desc: "Voice-triggered real-time object detection mode for personal safety scenarios.", stack: ["YOLOv2", "Python", "OpenCV"], href: "#" },
-  { name: "AI Voice Chatbot Robo", tag: "Voice cloning", desc: "Personalised chatbot that listens and replies in a cloned human voice.", stack: ["JS", "HTML", "Play.ht", "SpeechRec"], href: "#" },
-  { name: "Eyemate — Smart Glass", tag: "Hardware", desc: "AI glasses for visually impaired users — ultrasonic sensing with audio output.", stack: ["Arduino", "Python", "Ultrasonic"], href: "#" },
-  { name: "Voice Translation in Calls", tag: "Realtime", desc: "Live translation layer inside video calls so people can talk across languages.", stack: ["WebRTC", "Node.js", "Google Translate"], href: "#" },
-  { name: "AI Food Classification", tag: "ML", desc: "Image-recognition food classifier with nutrition suggestions.", stack: ["TensorFlow", "Python", "OpenCV", "Flask"], href: "#" },
-  { name: "AI Chatbot Assistant", tag: "NLP", desc: "Conversational AI that simulates human-like responses and answers queries in real time.", stack: ["Python", "Flask", "OpenAI", "LangChain", "Streamlit"], href: "#" },
-  { name: "JobFlow AI", tag: "Product", desc: "AI job application system — resume generation, opportunity matching and auto-apply.", stack: ["React", "Flask", "OpenAI", "MongoDB"], href: "#" },
-  { name: "Anonymous Article Platform", tag: "Web", desc: "Secure web app for posting articles anonymously — focused on mental health and expression.", stack: ["Flask", "HTML", "Python"], href: "#" },
-  { name: "AI Clothing 4U", tag: "Founder project", desc: "Personalised clothing suggestion system using AI-driven style detection.", stack: ["AI Model", "Flask", "Image Analysis"], href: "#" },
-  { name: "KEAM Mock Test Platform", tag: "Edtech", desc: "Student-friendly KEAM mock-test platform with auto-scoring and question analytics.", stack: ["HTML", "CSS", "JS", "Firebase"], href: "#" },
-  { name: "Jarvis Voice AI", tag: "Voice AI", desc: "Multi-functional voice AI chatbot for help-desk automation and natural interaction.", stack: ["Python", "NLP", "Speech"], href: "#" },
+  { name: "AI Shieldware", tag: "Live on Play Store", desc: "Android safety app with real-time AI alerts, voice commands, object detection and threat defence.", stack: ["Android", "Kotlin", "Flask", "Firebase", "Twilio", "OpenCV"], href: "https://play.google.com/store/apps/details?id=aishieldware.app", image: "https://i.ibb.co/7B9GSpW/AI-SHEILDWARE-fn-removebg-preview.png", github: "" },
+  { name: "AI Document Parsing System", tag: "Enterprise", desc: "Extracts structured data from unstructured DOC/DOCX reports — images, vulnerabilities, metadata.", stack: ["Python", "Flask", "python-docx", "PyWin32", "OpenAI"], href: "#", image: "https://i.ibb.co/JT8D2WZ/2493063-Blog-AI-Document-Processing-Complete-Guide-1200-X600-OPTION-1-111224.jpg", github: "https://github.com/fayaf2/AI-Document-Parsing" },
+  { name: "AI Doc Chat", tag: "RAG", desc: "Upload documents and chat with them. Precise answers grounded in your own files.", stack: ["Python", "LangChain", "OpenAI", "Streamlit"], href: "#", image: "https://i.ibb.co/hxvDJRcP/1-ef-1-F5j-Yj-TPNPQ-3w-RJ5vg.jpg", github: "https://github.com/fayaf2/AI-DOC-CHAT" },
+  { name: "AI Image Generator", tag: "Web", desc: "Text-to-image tool wrapped in a clean web UI on top of DALL·E and Stable Diffusion.", stack: ["Python", "Flask", "OpenAI", "JS"], href: "#", image: "https://i.ibb.co/xKFhrLgJ/ai-image-generator-hero-image.png", github: "https://github.com/fayaf2" },
+  { name: "Voice Assistant EVA", tag: "Desktop", desc: "A natural-language desktop assistant that understands and acts on smart commands.", stack: ["Python", "SpeechRecognition", "TTS"], href: "#", image: "https://i.ibb.co/jvdKJstW/images.jpg", github: "https://github.com/fayaf2/Helping-Mode" },
+  { name: "Helping Mode + YOLO", tag: "Vision", desc: "Voice-triggered real-time object detection mode for personal safety scenarios.", stack: ["YOLOv2", "Python", "OpenCV"], href: "#", image: "https://i.ibb.co/Q3HQjXCd/Object-detection-Real-world-applications-and-benefits.png", github: "https://github.com/fayaf2" },
+  { name: "AI Voice Chatbot Robo", tag: "Voice cloning", desc: "Personalised chatbot that listens and replies in a cloned human voice.", stack: ["JS", "HTML", "Play.ht", "SpeechRec"], href: "#", image: "https://i.ibb.co/Rkqwky6Q/IMG-4433.jpg", github: "https://github.com/fayaf2/Voice-Chat-bot-Robo" },
+  { name: "Eyemate — Smart Glass", tag: "Hardware", desc: "AI glasses for visually impaired users — ultrasonic sensing with audio output.", stack: ["Arduino", "Python", "Ultrasonic"], href: "#", image: "https://i.ibb.co/Fb0DpNLJ/torchit-jyoti-ai-smart-glass-for-the-visually-impaired-500x500.webp", github: "https://github.com/fayaf2/EyeMate" },
+  { name: "Voice Translation in Calls", tag: "Realtime", desc: "Live translation layer inside video calls so people can talk across languages.", stack: ["WebRTC", "Node.js", "Google Translate"], href: "#", image: "https://i.ibb.co/4gKKt5JR/online-meetings-with-live-translation-min.webp", github: "https://github.com/fayaf2" },
+  { name: "AI Food Classification", tag: "ML", desc: "Image-recognition food classifier with nutrition suggestions.", stack: ["TensorFlow", "Python", "OpenCV", "Flask"], href: "#", image: "https://i.ibb.co/3JBbpkH/Application.webp", github: "https://github.com/fayaf2/ai-food-classification" },
+  { name: "AI Chatbot Assistant", tag: "NLP", desc: "Conversational AI that simulates human-like responses and answers queries in real time.", stack: ["Python", "Flask", "OpenAI", "LangChain", "Streamlit"], href: "#", image: "https://i.ibb.co/svDmPX5Y/g0-YTRh7u-RHpb-WQg-SZz62b-O050.jpg", github: "https://github.com/fayaf2/ai-chatbot/" },
+  { name: "JobFlow AI", tag: "Product", desc: "AI job application system — resume generation, opportunity matching and auto-apply.", stack: ["React", "Flask", "OpenAI", "MongoDB"], href: "#", image: "https://i.ibb.co/gZm96DHs/ai-isnt-here-to-take-your-job-but-help-you-work-better.webp", github: "https://github.com/fayaf2/jobflow-ai" },
+  { name: "Anonymous Article Platform", tag: "Web", desc: "Secure web app for posting articles anonymously — focused on mental health and expression.", stack: ["Flask", "HTML", "Python"], href: "#", image: "https://i.ibb.co/4g7d1vJL/images-1.jpg", github: "https://github.com/fayaf2/Secret-Files" },
+  { name: "AI Clothing 4U", tag: "Founder project", desc: "Personalised clothing suggestion system using AI-driven style detection.", stack: ["AI Model", "Flask", "Image Analysis"], href: "#", image: "https://i.ibb.co/ynWr0PRZ/TE1-copy.png", github: "https://github.com/fayaf2" },
+  { name: "KEAM Mock Test Platform", tag: "Edtech", desc: "Student-friendly KEAM mock-test platform with auto-scoring and question analytics.", stack: ["HTML", "CSS", "JS", "Firebase"], href: "#", image: "https://i.ibb.co/N63SgHf4/04caa353-c406-4811-969d-ab13636c7f05-CI.jpg", github: "https://github.com/fayaf2/keam" },
+  { name: "Jarvis Voice AI", tag: "Voice AI", desc: "Multi-functional voice AI chatbot for help-desk automation and natural interaction.", stack: ["Python", "NLP", "Speech"], href: "#", image: "", github: "" },
 ];
 
 const testimonials: Array<{
@@ -494,19 +494,43 @@ function Projects() {
   return (
     <section id="projects" className="max-w-7xl mx-auto px-6 py-24 md:py-32">
       <SectionHeader kicker="04 — PROJECTS" title="Things I've built. Most live, some experimental." />
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {projects.map((p) => (
-          <article key={p.name} className="group relative rounded-xl border border-border bg-surface/60 p-6 hover:border-primary hover:-translate-y-1 transition-all duration-300">
-            <div className="flex items-start justify-between mb-4">
-              <div className="font-mono text-[10px] text-primary uppercase tracking-wider">{p.tag}</div>
-              <span className="text-muted-foreground group-hover:text-primary transition">↗</span>
-            </div>
-            <h3 className="text-xl font-semibold mb-2">{p.name}</h3>
-            <p className="text-sm text-muted-foreground mb-5 leading-relaxed">{p.desc}</p>
-            <div className="flex flex-wrap gap-1.5">
-              {p.stack.map((s) => (
-                <span key={s} className="text-[10px] font-mono px-2 py-1 rounded bg-surface-2 text-muted-foreground border border-border">{s}</span>
-              ))}
+          <article key={p.name} className="group flex flex-col relative rounded-xl border border-border bg-surface/60 hover:border-primary hover:-translate-y-1 transition-all duration-300 overflow-hidden">
+            {p.image && (
+              <div className="relative aspect-[16/9] w-full overflow-hidden border-b border-border">
+                <img src={p.image} alt={p.name} className="absolute inset-0 size-full object-cover group-hover:scale-105 transition duration-500" />
+              </div>
+            )}
+            <div className="p-6 flex flex-col flex-1">
+              <div className="flex items-start justify-between mb-4">
+                <div className="font-mono text-[10px] text-primary uppercase tracking-wider">{p.tag}</div>
+                <div className="flex gap-3">
+                  {p.github && p.github !== "#" && (
+                    <a href={p.github} target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition" title="GitHub">
+                      <svg viewBox="0 0 24 24" fill="currentColor" className="size-4">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                      </svg>
+                    </a>
+                  )}
+                  {p.href && p.href !== "#" && (
+                    <a href={p.href} target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition" title="Visit">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="size-4">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                        <polyline points="15 3 21 3 21 9" />
+                        <line x1="10" y1="14" x2="21" y2="3" />
+                      </svg>
+                    </a>
+                  )}
+                </div>
+              </div>
+              <h3 className="text-xl font-semibold mb-2">{p.name}</h3>
+              <p className="text-sm text-muted-foreground mb-5 leading-relaxed">{p.desc}</p>
+              <div className="flex flex-wrap gap-1.5 mt-auto">
+                {p.stack.map((s) => (
+                  <span key={s} className="text-[10px] font-mono px-2 py-1 rounded bg-surface-2 text-muted-foreground border border-border">{s}</span>
+                ))}
+              </div>
             </div>
           </article>
         ))}
