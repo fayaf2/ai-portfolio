@@ -350,12 +350,18 @@ function Portfolio() {
 function Nav() {
   return (
     <header className="sticky top-0 z-50 backdrop-blur-xl bg-background/60 border-b border-border">
-      <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-        <a href="#top" className="flex items-center gap-2 font-mono text-sm">
-          <span className="size-2 rounded-full bg-primary animate-pulse-dot" />
-          <span className="font-semibold">fayaz.pm</span>
-        </a>
-        <nav className="hidden md:flex items-center gap-8 text-sm text-muted-foreground">
+      <div className="max-w-7xl mx-auto px-6 py-4 flex flex-col md:flex-row md:items-center justify-between gap-4 md:gap-0">
+        <div className="flex items-center justify-between w-full md:w-auto">
+          <a href="#top" className="flex items-center gap-2 font-mono text-sm">
+            <span className="size-2 rounded-full bg-primary animate-pulse-dot" />
+            <span className="font-semibold">fayaz.pm</span>
+          </a>
+          <a href="https://www.linkedin.com/in/fayaz-pm/" target="_blank" rel="noreferrer"
+             className="md:hidden text-xs px-3 py-1.5 rounded bg-primary text-primary-foreground font-medium hover:opacity-90 transition">
+            LinkedIn ↗
+          </a>
+        </div>
+        <nav className="flex items-center gap-6 md:gap-8 text-sm text-muted-foreground overflow-x-auto whitespace-nowrap no-scrollbar pb-2 md:pb-0 -mx-6 px-6 md:mx-0 md:px-0">
           <a href="#about" className="hover:text-foreground transition">About</a>
           <a href="#work" className="hover:text-foreground transition">Work</a>
           <a href="#expertise" className="hover:text-foreground transition">Expertise</a>
@@ -367,7 +373,7 @@ function Nav() {
           <a href="#contact" className="hover:text-foreground transition">Contact</a>
         </nav>
         <a href="https://www.linkedin.com/in/fayaz-pm/" target="_blank" rel="noreferrer"
-           className="text-sm px-4 py-2 rounded-md bg-primary text-primary-foreground font-medium hover:opacity-90 transition">
+           className="hidden md:block text-sm px-4 py-2 rounded-md bg-primary text-primary-foreground font-medium hover:opacity-90 transition">
           LinkedIn ↗
         </a>
       </div>
