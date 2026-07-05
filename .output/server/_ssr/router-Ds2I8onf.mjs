@@ -1,14 +1,14 @@
 import { a as __toESM } from "../_runtime.mjs";
 import { c as require_jsx_runtime, s as require_react } from "../_libs/@radix-ui/react-accordion+[...].mjs";
 import { M as useRouter, c as HeadContent, d as Outlet, f as lazyRouteComponent, h as Link, m as createRootRouteWithContext, p as createFileRoute, s as Scripts, u as createRouter } from "../_libs/@tanstack/react-router+[...].mjs";
-import { t as Route$3 } from "./blog._slug-BhwiQztF.mjs";
+import { t as Route$4 } from "./blog._slug-CWj77iHV.mjs";
 import { t as fayaz_default } from "./fayaz-CiFctX8b.mjs";
 import { t as QueryClient } from "../_libs/tanstack__query-core.mjs";
 import { t as QueryClientProvider } from "../_libs/tanstack__react-query.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-DzSvmJWD.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-Ds2I8onf.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
-var styles_default = "/assets/styles-D4ywhItS.css";
+var styles_default = "/assets/styles-BrYloJ-M.css";
 function reportLovableError(error, context = {}) {
 	if (typeof window === "undefined") return;
 	window.__lovableEvents?.captureException?.(error, {
@@ -89,7 +89,7 @@ function ErrorComponent({ error, reset }) {
 		})
 	});
 }
-var Route$2 = createRootRouteWithContext()({
+var Route$3 = createRootRouteWithContext()({
 	head: () => ({
 		meta: [
 			{ charSet: "utf-8" },
@@ -190,16 +190,28 @@ function RootShell({ children }) {
 				],
 				"sameAs": ["https://github.com/fayaf2"]
 			}) }
-		})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("body", { children: [children, /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Scripts, {})] })]
+		})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("body", { children: [
+			children,
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Scripts, {}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("script", { src: "https://www.noupe.com/embed/019f321907a87000839f0869eaf284e9d45e.js" })
+		] })]
 	});
 }
 function RootComponent() {
-	const { queryClient } = Route$2.useRouteContext();
+	const { queryClient } = Route$3.useRouteContext();
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(QueryClientProvider, {
 		client: queryClient,
 		children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Outlet, {})
 	});
 }
+var $$splitComponentImporter$2 = () => import("./blogs-Bd_3nU5e.mjs");
+var Route$2 = createFileRoute("/blogs")({
+	head: () => ({ meta: [{ title: "Blogs | Fayaz PM - AI Specialist" }, {
+		name: "description",
+		content: "Read the latest articles on Artificial Intelligence, Cybersecurity, Large Language Models, and Autonomous Agents by Fayaz PM."
+	}] }),
+	component: lazyRouteComponent($$splitComponentImporter$2, "component")
+});
 var $$splitComponentImporter$1 = () => import("./ai-specialist-D_w06Wr1.mjs");
 var Route$1 = createFileRoute("/ai-specialist")({
 	head: () => ({ meta: [
@@ -223,7 +235,7 @@ var Route$1 = createFileRoute("/ai-specialist")({
 	] }),
 	component: lazyRouteComponent($$splitComponentImporter$1, "component")
 });
-var $$splitComponentImporter = () => import("./routes-DFv4XIdK.mjs");
+var $$splitComponentImporter = () => import("./routes-DjbH_DYr.mjs");
 var Route = createFileRoute("/")({
 	head: () => ({ meta: [
 		{ title: "Fayaz PM | Best AI Specialist in the World & India | AI Innovation Lead" },
@@ -258,25 +270,31 @@ var Route = createFileRoute("/")({
 	] }),
 	component: lazyRouteComponent($$splitComponentImporter, "component")
 });
+var BlogsRoute = Route$2.update({
+	id: "/blogs",
+	path: "/blogs",
+	getParentRoute: () => Route$3
+});
 var AiSpecialistRoute = Route$1.update({
 	id: "/ai-specialist",
 	path: "/ai-specialist",
-	getParentRoute: () => Route$2
+	getParentRoute: () => Route$3
 });
 var rootRouteChildren = {
 	IndexRoute: Route.update({
 		id: "/",
 		path: "/",
-		getParentRoute: () => Route$2
+		getParentRoute: () => Route$3
 	}),
 	AiSpecialistRoute,
-	BlogSlugRoute: Route$3.update({
+	BlogsRoute,
+	BlogSlugRoute: Route$4.update({
 		id: "/blog/$slug",
 		path: "/blog/$slug",
-		getParentRoute: () => Route$2
+		getParentRoute: () => Route$3
 	})
 };
-var routeTree = Route$2._addFileChildren(rootRouteChildren)._addFileTypes();
+var routeTree = Route$3._addFileChildren(rootRouteChildren)._addFileTypes();
 var getRouter = () => {
 	return createRouter({
 		routeTree,

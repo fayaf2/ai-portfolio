@@ -902,7 +902,7 @@ function Footer() {
     <footer className="border-t border-border">
       <div className="max-w-7xl mx-auto px-6 py-8 flex flex-col sm:flex-row gap-3 items-center justify-between text-xs font-mono text-muted-foreground">
         <div>© 2026 Fayaz PM — Built with care.</div>
-        <div>Kasaragod, IN · Dubai, UAE · <span className="text-primary">●</span> available for new work</div>
+        <div>Kasaragod, IN · Dubai, UAE · <span className="text-primary">●</span> available</div>
       </div>
     </footer>
   );

@@ -158,6 +158,19 @@ var ArrowLeft = createLucideIcon("arrow-left", [["path", {
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
+var ArrowRight = createLucideIcon("arrow-right", [["path", {
+	d: "M5 12h14",
+	key: "1ays0h"
+}], ["path", {
+	d: "m12 5 7 7-7 7",
+	key: "xquz4c"
+}]]);
+/**
+* @license lucide-react v0.575.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
 var Bot = createLucideIcon("bot", [
 	["path", {
 		d: "M12 8V4H8",
@@ -451,4 +464,4 @@ var Zap = createLucideIcon("zap", [["path", {
 	key: "1xq2db"
 }]]);
 //#endregion
-export { Layers as _, Mic as a, Lock as c, ChevronDown as d, Building as f, Activity as g, ArrowLeft as h, Phone as i, FileText as l, Bot as m, TrendingUp as n, MessageSquare as o, Brain as p, ShieldCheck as r, MapPin as s, Zap as t, Eye as u };
+export { Activity as _, Mic as a, Lock as c, ChevronDown as d, Building as f, ArrowLeft as g, ArrowRight as h, Phone as i, FileText as l, Bot as m, TrendingUp as n, MessageSquare as o, Brain as p, ShieldCheck as r, MapPin as s, Zap as t, Eye as u, Layers as v };

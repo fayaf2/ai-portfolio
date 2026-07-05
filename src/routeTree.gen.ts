@@ -9,10 +9,16 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as BlogsRouteImport } from './routes/blogs'
 import { Route as AiSpecialistRouteImport } from './routes/ai-specialist'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 
+const BlogsRoute = BlogsRouteImport.update({
+  id: '/blogs',
+  path: '/blogs',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AiSpecialistRoute = AiSpecialistRouteImport.update({
   id: '/ai-specialist',
   path: '/ai-specialist',
@@ -32,35 +38,46 @@ const BlogSlugRoute = BlogSlugRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/ai-specialist': typeof AiSpecialistRoute
+  '/blogs': typeof BlogsRoute
   '/blog/$slug': typeof BlogSlugRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/ai-specialist': typeof AiSpecialistRoute
+  '/blogs': typeof BlogsRoute
   '/blog/$slug': typeof BlogSlugRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/ai-specialist': typeof AiSpecialistRoute
+  '/blogs': typeof BlogsRoute
   '/blog/$slug': typeof BlogSlugRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/ai-specialist' | '/blog/$slug'
+  fullPaths: '/' | '/ai-specialist' | '/blogs' | '/blog/$slug'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/ai-specialist' | '/blog/$slug'
-  id: '__root__' | '/' | '/ai-specialist' | '/blog/$slug'
+  to: '/' | '/ai-specialist' | '/blogs' | '/blog/$slug'
+  id: '__root__' | '/' | '/ai-specialist' | '/blogs' | '/blog/$slug'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AiSpecialistRoute: typeof AiSpecialistRoute
+  BlogsRoute: typeof BlogsRoute
   BlogSlugRoute: typeof BlogSlugRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/blogs': {
+      id: '/blogs'
+      path: '/blogs'
+      fullPath: '/blogs'
+      preLoaderRoute: typeof BlogsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/ai-specialist': {
       id: '/ai-specialist'
       path: '/ai-specialist'
@@ -88,6 +105,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AiSpecialistRoute: AiSpecialistRoute,
+  BlogsRoute: BlogsRoute,
   BlogSlugRoute: BlogSlugRoute,
 }
 export const routeTree = rootRouteImport
