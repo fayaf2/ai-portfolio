@@ -185,7 +185,7 @@ export const blogs: Blog[] = [
     summary: "Extracting structured JSON from unstructured PDFs and images using multimodal models.",
     date: "Jul 22, 2025",
     tag: "Document AI",
-    image: "/assets/blog-1.png",
+    image: "/assets/blog-6.png",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Automated Document Parsing with Gemini 2.0</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Document AI. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -218,7 +218,7 @@ export const blogs: Blog[] = [
     summary: "Challenges and solutions for running complex models on STM32 and Raspberry Pi.",
     date: "Jul 05, 2025",
     tag: "Edge AI",
-    image: "/assets/blog-2.png",
+    image: "/assets/blog-7.png",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Deploying AI Models on the Edge</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Edge AI. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -249,7 +249,7 @@ export const blogs: Blog[] = [
     summary: "Analyzing the rapid progression of TTS models and the tools needed to detect audio deepfakes.",
     date: "Jun 19, 2025",
     tag: "Speech AI",
-    image: "/assets/blog-3.png",
+    image: "/assets/blog-8.png",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Voice Cloning Ethics and Detection</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Speech AI. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -282,7 +282,7 @@ export const blogs: Blog[] = [
     summary: "Exploring the Python ecosystem's dominance and the rise of fast alternatives like Rust.",
     date: "Jun 02, 2025",
     tag: "Software Engineering",
-    image: "/assets/blog-4.png",
+    image: "/assets/blog-9.png",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Why Python Remains the King of AI</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Software Engineering. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -313,7 +313,7 @@ export const blogs: Blog[] = [
     summary: "Integrating AI-driven anomaly detection into zero-trust network frameworks.",
     date: "May 20, 2025",
     tag: "Cybersecurity",
-    image: "/assets/blog-5.png",
+    image: "/assets/blog-10.png",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Zero-Trust Architecture in the Age of AI</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Cybersecurity. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -344,7 +344,7 @@ export const blogs: Blog[] = [
     summary: "A practical guide to efficient model adaptation using Low-Rank Adaptation.",
     date: "May 08, 2025",
     tag: "LLMs",
-    image: "/assets/blog-1.png",
+    image: "/assets/blog-11.png",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Fine-Tuning Open Source LLMs via LoRA</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach LLMs. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -375,7 +375,7 @@ export const blogs: Blog[] = [
     summary: "How generative AI is breaking down barriers for visually and hearing-impaired users.",
     date: "Apr 25, 2025",
     tag: "Assistive AI",
-    image: "/assets/blog-2.png",
+    image: "/assets/blog-12.png",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>AI-Powered Accessibility Tools</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Assistive AI. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -406,7 +406,7 @@ export const blogs: Blog[] = [
     summary: "Orchestrating multi-agent systems and custom tools with LangChain and LangGraph.",
     date: "Apr 11, 2025",
     tag: "AI Agents",
-    image: "/assets/blog-3.png",
+    image: "/assets/blog-13.png",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Mastering LangChain for Complex Workflows</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach AI Agents. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -437,7 +437,7 @@ export const blogs: Blog[] = [
     summary: "Understanding how attackers manipulate model inputs to force incorrect predictions.",
     date: "Mar 29, 2025",
     tag: "Security AI",
-    image: "/assets/blog-4.png",
+    image: "/assets/blog-14.png",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>The Threat of Adversarial Machine Learning</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Security AI. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -468,7 +468,7 @@ export const blogs: Blog[] = [
     summary: "Best practices for asynchronous endpoints, batching, and deploying AI models in production.",
     date: "Mar 15, 2025",
     tag: "Backend",
-    image: "/assets/blog-5.png",
+    image: "/assets/blog-15.png",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Scaling FastAPI for AI Microservices</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Backend. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -499,7 +499,7 @@ export const blogs: Blog[] = [
     summary: "The shift towards models that seamlessly process text, audio, images, and video simultaneously.",
     date: "Feb 28, 2025",
     tag: "Research",
-    image: "/assets/blog-1.png",
+    image: "/assets/blog-16.png",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Multimodal AI: Beyond Text</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Research. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -529,7 +529,7 @@ export const blogs: Blog[] = [
     summary: "Using Named Entity Recognition to automatically redact sensitive information in enterprise chat apps.",
     date: "Feb 10, 2025",
     tag: "NLP",
-    image: "/assets/blog-2.png",
+    image: "/assets/blog-17.png",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Protecting PII with NLP Models</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach NLP. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -559,7 +559,7 @@ export const blogs: Blog[] = [
     summary: "Transitioning traditional BI dashboards into proactive, AI-driven forecasting engines.",
     date: "Jan 22, 2025",
     tag: "Data Science",
-    image: "/assets/blog-3.png",
+    image: "/assets/blog-1.png",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>From Analytics to Predictive AI</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Data Science. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -589,7 +589,7 @@ export const blogs: Blog[] = [
     summary: "Cost analysis and optimization strategies when relying on OpenAI and Anthropic APIs.",
     date: "Jan 05, 2025",
     tag: "Strategy",
-    image: "/assets/blog-4.png",
+    image: "/assets/blog-2.png",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>The Economics of API-Driven AI</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Strategy. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -619,7 +619,7 @@ export const blogs: Blog[] = [
     summary: "Lessons learned from building and launching an AI-powered personal safety app on the Play Store.",
     date: "Mar 28, 2025",
     tag: "Founder Story",
-    image: "/assets/blog-5.png",
+    image: "/assets/blog-3.png",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>My Journey Building 'AI Shieldware'</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Founder Story. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
