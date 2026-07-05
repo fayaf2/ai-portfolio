@@ -2,12 +2,12 @@ import { a as __toESM } from "../_runtime.mjs";
 import { t as motion } from "../_libs/framer-motion.mjs";
 import { a as Trigger2, c as require_jsx_runtime, i as Root2, n as Header, r as Item, s as require_react, t as Content2 } from "../_libs/@radix-ui/react-accordion+[...].mjs";
 import { _ as Activity, a as Mic, d as ChevronDown, f as Building, l as FileText, m as Bot, n as TrendingUp, o as MessageSquare, p as Brain, r as ShieldCheck, s as MapPin, u as Eye, v as Layers } from "../_libs/lucide-react.mjs";
-import { t as blogs } from "./blogs-YFCN3S8f.mjs";
+import { t as blogs } from "./blogs-PaG96Wg3.mjs";
 import { h as Link } from "../_libs/@tanstack/react-router+[...].mjs";
 import { t as fayaz_default } from "./fayaz-CiFctX8b.mjs";
 import { t as clsx } from "../_libs/clsx.mjs";
 import { t as twMerge } from "../_libs/tailwind-merge.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-DjbH_DYr.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-USUWyUVK.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function cn(...inputs) {
@@ -675,18 +675,27 @@ function Nav() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("header", {
 		className: "sticky top-0 z-50 backdrop-blur-xl bg-background/60 border-b border-border",
 		children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-			className: "max-w-7xl mx-auto px-6 py-4 flex items-center justify-between",
+			className: "max-w-7xl mx-auto px-6 py-4 flex flex-col md:flex-row md:items-center justify-between gap-4 md:gap-0",
 			children: [
-				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", {
-					href: "#top",
-					className: "flex items-center gap-2 font-mono text-sm",
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "size-2 rounded-full bg-primary animate-pulse-dot" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-						className: "font-semibold",
-						children: "fayaz.pm"
+				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "flex items-center justify-between w-full md:w-auto",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", {
+						href: "#top",
+						className: "flex items-center gap-2 font-mono text-sm",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "size-2 rounded-full bg-primary animate-pulse-dot" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+							className: "font-semibold",
+							children: "fayaz.pm"
+						})]
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+						href: "https://www.linkedin.com/in/fayaz-pm/",
+						target: "_blank",
+						rel: "noreferrer",
+						className: "md:hidden text-xs px-3 py-1.5 rounded bg-primary text-primary-foreground font-medium hover:opacity-90 transition",
+						children: "LinkedIn ↗"
 					})]
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("nav", {
-					className: "hidden md:flex items-center gap-8 text-sm text-muted-foreground",
+					className: "flex items-center gap-6 md:gap-8 text-sm text-muted-foreground overflow-x-auto whitespace-nowrap no-scrollbar pb-2 md:pb-0 -mx-6 px-6 md:mx-0 md:px-0",
 					children: [
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
 							href: "#about",
@@ -739,7 +748,7 @@ function Nav() {
 					href: "https://www.linkedin.com/in/fayaz-pm/",
 					target: "_blank",
 					rel: "noreferrer",
-					className: "text-sm px-4 py-2 rounded-md bg-primary text-primary-foreground font-medium hover:opacity-90 transition",
+					className: "hidden md:block text-sm px-4 py-2 rounded-md bg-primary text-primary-foreground font-medium hover:opacity-90 transition",
 					children: "LinkedIn ↗"
 				})
 			]
@@ -1535,7 +1544,7 @@ function Footer() {
 					className: "text-primary",
 					children: "●"
 				}),
-				" available for new work"
+				" available"
 			] })]
 		})
 	});

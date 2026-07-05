@@ -1,10 +1,10 @@
 import { t as motion } from "../_libs/framer-motion.mjs";
 import { c as require_jsx_runtime } from "../_libs/@radix-ui/react-accordion+[...].mjs";
 import { g as ArrowLeft } from "../_libs/lucide-react.mjs";
-import { t as blogs } from "./blogs-YFCN3S8f.mjs";
+import { t as blogs } from "./blogs-PaG96Wg3.mjs";
 import { h as Link } from "../_libs/@tanstack/react-router+[...].mjs";
-import { t as Route } from "./blog._slug-CWj77iHV.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/blog._slug-boMeN0jP.js
+import { t as Route } from "./blog._slug-CWonXjLQ.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/blog._slug-Cqu_gPdh.js
 var import_jsx_runtime = require_jsx_runtime();
 function BlogPost() {
 	const { slug } = Route.useParams();

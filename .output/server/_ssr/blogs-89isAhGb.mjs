@@ -1,9 +1,9 @@
 import { t as motion } from "../_libs/framer-motion.mjs";
 import { c as require_jsx_runtime } from "../_libs/@radix-ui/react-accordion+[...].mjs";
 import { h as ArrowRight } from "../_libs/lucide-react.mjs";
-import { t as blogs } from "./blogs-YFCN3S8f.mjs";
+import { t as blogs } from "./blogs-PaG96Wg3.mjs";
 import { h as Link } from "../_libs/@tanstack/react-router+[...].mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/blogs-Bd_3nU5e.js
+//#region node_modules/.nitro/vite/services/ssr/assets/blogs-89isAhGb.js
 var import_jsx_runtime = require_jsx_runtime();
 function BlogsPage() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {

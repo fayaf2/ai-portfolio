@@ -1,14 +1,14 @@
 import { a as __toESM } from "../_runtime.mjs";
 import { c as require_jsx_runtime, s as require_react } from "../_libs/@radix-ui/react-accordion+[...].mjs";
 import { M as useRouter, c as HeadContent, d as Outlet, f as lazyRouteComponent, h as Link, m as createRootRouteWithContext, p as createFileRoute, s as Scripts, u as createRouter } from "../_libs/@tanstack/react-router+[...].mjs";
-import { t as Route$4 } from "./blog._slug-CWj77iHV.mjs";
+import { t as Route$4 } from "./blog._slug-CWonXjLQ.mjs";
 import { t as fayaz_default } from "./fayaz-CiFctX8b.mjs";
 import { t as QueryClient } from "../_libs/tanstack__query-core.mjs";
 import { t as QueryClientProvider } from "../_libs/tanstack__react-query.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-Ds2I8onf.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-MBZYimh4.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
-var styles_default = "/assets/styles-BrYloJ-M.css";
+var styles_default = "/assets/styles-D_FFDmFS.css";
 function reportLovableError(error, context = {}) {
 	if (typeof window === "undefined") return;
 	window.__lovableEvents?.captureException?.(error, {
@@ -204,7 +204,7 @@ function RootComponent() {
 		children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Outlet, {})
 	});
 }
-var $$splitComponentImporter$2 = () => import("./blogs-Bd_3nU5e.mjs");
+var $$splitComponentImporter$2 = () => import("./blogs-89isAhGb.mjs");
 var Route$2 = createFileRoute("/blogs")({
 	head: () => ({ meta: [{ title: "Blogs | Fayaz PM - AI Specialist" }, {
 		name: "description",
@@ -235,7 +235,7 @@ var Route$1 = createFileRoute("/ai-specialist")({
 	] }),
 	component: lazyRouteComponent($$splitComponentImporter$1, "component")
 });
-var $$splitComponentImporter = () => import("./routes-DjbH_DYr.mjs");
+var $$splitComponentImporter = () => import("./routes-USUWyUVK.mjs");
 var Route = createFileRoute("/")({
 	head: () => ({ meta: [
 		{ title: "Fayaz PM | Best AI Specialist in the World & India | AI Innovation Lead" },

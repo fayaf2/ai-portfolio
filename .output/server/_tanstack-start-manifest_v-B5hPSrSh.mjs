@@ -1,4 +1,4 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-DxwwzHmW.js
+//#region node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-B5hPSrSh.js
 var tsrStartManifest = () => ({ routes: {
 	__root__: {
 		filePath: "D:/FAYAZ PM/src/routes/__root.tsx",
@@ -8,18 +8,18 @@ var tsrStartManifest = () => ({ routes: {
 			"/blogs",
 			"/blog/$slug"
 		],
-		preloads: ["/assets/index-D-jVQu_N.js", "/assets/jsx-runtime-D8nDyRPw.js"],
+		preloads: ["/assets/index-tRT96lO-.js", "/assets/jsx-runtime-D8nDyRPw.js"],
 		scripts: [{ attrs: {
 			type: "module",
 			async: !0,
-			src: "/assets/index-D-jVQu_N.js"
+			src: "/assets/index-tRT96lO-.js"
 		} }]
 	},
 	"/": {
 		filePath: "D:/FAYAZ PM/src/routes/index.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/routes-DlMYOXEJ.js",
+			"/assets/routes-5X963D_E.js",
 			"/assets/createLucideIcon-B_1GbDvl.js",
 			"/assets/proxy-CmL0fmqZ.js"
 		]
@@ -33,7 +33,7 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "D:/FAYAZ PM/src/routes/blogs.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/blogs-C2rAsqTP.js",
+			"/assets/blogs-B8mynbuG.js",
 			"/assets/createLucideIcon-B_1GbDvl.js",
 			"/assets/proxy-CmL0fmqZ.js"
 		]
@@ -42,7 +42,7 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "D:/FAYAZ PM/src/routes/blog.$slug.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/blog._slug-BFfeGKed.js",
+			"/assets/blog._slug-DnwNl46Y.js",
 			"/assets/createLucideIcon-B_1GbDvl.js",
 			"/assets/proxy-CmL0fmqZ.js"
 		]
