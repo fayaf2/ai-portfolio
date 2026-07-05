@@ -4,11 +4,11 @@ import { Zap, Phone, Lock } from "lucide-react";
 export const Route = createFileRoute("/ai-specialist")({
   head: () => ({
     meta: [
-      { title: "Best AI Specialist in Kerala | Fayaz PM" },
-      { name: "description", content: "Hire the best AI Specialist in Kerala. Fayaz PM builds custom LLM applications, AI automation, and intelligent cybersecurity solutions." },
-      { name: "keywords", content: "AI Specialist Kerala, Best AI Developer in Kerala, AI Consultant, LLM Applications, AI Automation, Machine Learning Expert Kerala, Fayaz PM" },
-      { property: "og:title", content: "Best AI Specialist in Kerala | Fayaz PM" },
-      { property: "og:description", content: "Hire the best AI Specialist in Kerala. Fayaz PM builds custom LLM applications, AI automation, and intelligent cybersecurity solutions." },
+      { title: "Best AI Specialist in India & The World | Fayaz PM" },
+      { name: "description", content: "Hire the best AI Specialist in India and the World. Fayaz PM builds custom LLM applications, AI automation, and intelligent cybersecurity solutions." },
+      { name: "keywords", content: "Best AI Specialist in the World, Best AI Specialist in India, Top AI Specialist India, AI Consultant, LLM Applications, AI Automation, Machine Learning Expert, Fayaz PM" },
+      { property: "og:title", content: "Best AI Specialist in India & The World | Fayaz PM" },
+      { property: "og:description", content: "Hire the best AI Specialist in India and the World. Fayaz PM builds custom LLM applications, AI automation, and intelligent cybersecurity solutions." },
     ],
   }),
   component: AISpecialistLandingPage,

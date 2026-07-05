@@ -92,7 +92,7 @@ function BlogPost() {
           <div className="max-w-3xl mx-auto mt-20 pt-10 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-6">
             <div>
               <div className="font-semibold text-lg">Written by Fayaz P M</div>
-              <div className="text-sm text-muted-foreground">The AI Architect</div>
+              <div className="text-sm text-muted-foreground">The AI Specialist</div>
             </div>
             <Link to="/" className="px-6 py-3 rounded-full bg-primary text-primary-foreground font-medium hover:opacity-90 transition">
               Explore My Work

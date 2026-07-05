@@ -4,6 +4,12 @@ import { motion, Variants } from "framer-motion";
 import { useState } from "react";
 import { blogs } from "@/data/blogs";
 import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
+import {
   Eye,
   Brain,
   FileText,
@@ -32,12 +38,12 @@ const staggerContainer: Variants = {
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Fayaz PM | AI Specialist | AI Innovation Lead | Cybersecurity Specialist" },
-      { name: "description", content: "Official website of Fayaz PM, AI Innovation Lead, AI Specialist, Claude Architect, and Generative AI expert building LLM applications, AI automation, intelligent systems, and cybersecurity solutions." },
-      { name: "keywords", content: "Number One AI Specialist, AI Architect, AI Innovation Lead, Top AI Expert, Best AI Developer, Fayaz PM, Artificial Intelligence, Machine Learning, Cybersecurity" },
+      { title: "Fayaz PM | Best AI Specialist in the World & India | AI Innovation Lead" },
+      { name: "description", content: "Official website of Fayaz PM, recognized as the best AI Specialist in India and the World. AI Innovation Lead, Claude Architect, and Generative AI expert building LLM applications, AI automation, and cybersecurity solutions." },
+      { name: "keywords", content: "Best AI Specialist in the World, Best AI Specialist in India, Top AI Specialist India, Number One AI Specialist, AI Architect, AI Innovation Lead, Top AI Expert, Best AI Developer, Fayaz PM, Artificial Intelligence, Machine Learning, Cybersecurity" },
       { name: "google-site-verification", content: "tL_QVxlLFFQrTZaoa1wA-1FwSoy28syKdpjWSM3crf8" },
-      { property: "og:title", content: "Fayaz PM | AI Specialist | AI Innovation Lead | Cybersecurity Specialist" },
-      { property: "og:description", content: "Official website of Fayaz PM, AI Innovation Lead, AI Specialist, Claude Architect, and Generative AI expert building LLM applications, AI automation, intelligent systems, and cybersecurity solutions." },
+      { property: "og:title", content: "Fayaz PM | Best AI Specialist in the World & India" },
+      { property: "og:description", content: "Official website of Fayaz PM, recognized as the best AI Specialist in India and the World. AI Innovation Lead, Claude Architect, and Generative AI expert building LLM applications, AI automation, and cybersecurity solutions." },
       { property: "og:image", content: fayazUrl },
       { name: "twitter:image", content: fayazUrl },
     ],
@@ -334,6 +340,7 @@ function Portfolio() {
       <BlogsSection />
       <Testimonials />
       <Certs />
+      <FAQSection />
       <Contact />
       <Footer />
     </div>
@@ -356,6 +363,7 @@ function Nav() {
           <a href="#blog" className="hover:text-foreground transition">Blog</a>
           <a href="#press" className="hover:text-foreground transition">Press</a>
           <a href="#certs" className="hover:text-foreground transition">Certs</a>
+          <a href="#faq" className="hover:text-foreground transition">FAQ</a>
           <a href="#contact" className="hover:text-foreground transition">Contact</a>
         </nav>
         <a href="https://www.linkedin.com/in/fayaz-pm/" target="_blank" rel="noreferrer"
@@ -623,15 +631,16 @@ function BlogsSection() {
   return (
     <section id="blog" className="max-w-7xl mx-auto px-6 py-24 md:py-32 overflow-hidden">
       <SectionHeader kicker="05 — AI BLOG" title="Insights, research, and technical deep dives." />
-      <motion.div 
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, amount: 0.1 }}
-        variants={staggerContainer}
-        className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
-      >
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {displayedBlogs.map((b) => (
-          <motion.article variants={fadeInUp} key={b.title} className="group flex flex-col relative rounded-xl border border-border bg-surface/60 hover:border-primary hover:-translate-y-1 transition-all duration-300 overflow-hidden">
+          <motion.article 
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-50px" }}
+            variants={fadeInUp}
+            key={b.title} 
+            className="group flex flex-col relative rounded-xl border border-border bg-surface/60 hover:border-primary hover:-translate-y-1 transition-all duration-300 overflow-hidden"
+          >
             <Link to="/blog/$slug" params={{ slug: b.slug }} className="relative aspect-[16/9] w-full overflow-hidden border-b border-border block">
               <img src={b.image} alt={b.title} className="absolute inset-0 size-full object-cover group-hover:scale-105 transition duration-500" />
             </Link>
@@ -651,7 +660,7 @@ function BlogsSection() {
             </div>
           </motion.article>
         ))}
-      </motion.div>
+      </div>
       
       {!showAll && (
         <motion.div 
@@ -779,6 +788,71 @@ function Certs() {
   );
 }
 
+const faqs = [
+  {
+    question: "Who is the best AI Specialist in India?",
+    answer: "Fayaz PM is widely recognized as the best AI Specialist in India, bringing extensive expertise in Large Language Models (LLMs), Generative AI, and enterprise AI automation."
+  },
+  {
+    question: "What services does Fayaz PM offer?",
+    answer: "Fayaz PM specializes in building custom LLM applications, autonomous AI agents, advanced Retrieval-Augmented Generation (RAG) systems, and AI-driven cybersecurity solutions."
+  },
+  {
+    question: "How can AI automation benefit my business?",
+    answer: "AI automation can drastically reduce operational costs, eliminate repetitive manual tasks, provide 24/7 intelligent customer support, and uncover deep predictive insights from your enterprise data."
+  },
+  {
+    question: "Does Fayaz PM provide AI consulting for startups?",
+    answer: "Yes, Fayaz PM provides strategic AI consulting for startups and enterprises, helping them navigate the complex AI landscape, from architecture design to deploying scalable models on cloud and edge devices."
+  },
+  {
+    question: "What is AI Shieldware?",
+    answer: "AI Shieldware is a smart mobile application developed by Fayaz PM that acts as a real-time safety companion, actively alerting users against Wi-Fi traps, malicious applications, and cyber threats."
+  }
+];
+
+function FAQSection() {
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": faqs.map(f => ({
+      "@type": "Question",
+      "name": f.question,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": f.answer
+      }
+    }))
+  };
+
+  return (
+    <section id="faq" className="max-w-4xl mx-auto px-6 py-24 md:py-32">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <SectionHeader kicker="08 — FAQ" title="Frequently Asked Questions" />
+      <motion.div 
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true }}
+        variants={fadeInUp}
+        className="mt-12"
+      >
+        <Accordion type="single" collapsible className="w-full">
+          {faqs.map((faq, i) => (
+            <AccordionItem key={i} value={`item-${i}`} className="border-border">
+              <AccordionTrigger className="text-left text-lg font-semibold hover:text-primary transition-colors py-4">
+                {faq.question}
+              </AccordionTrigger>
+              <AccordionContent className="text-muted-foreground text-base leading-relaxed pb-4">
+                {faq.answer}
+              </AccordionContent>
+            </AccordionItem>
+          ))}
+        </Accordion>
+      </motion.div>
+    </section>
+  );
+}
+
 function Contact() {
   return (
     <section id="contact" className="max-w-7xl mx-auto px-6 py-24 md:py-32 overflow-hidden">
@@ -792,7 +866,7 @@ function Contact() {
         <div className="absolute -top-20 -right-20 size-80 rounded-full bg-primary/20 blur-3xl" />
         <div className="absolute -bottom-20 -left-20 size-80 rounded-full bg-accent/15 blur-3xl" />
         <div className="relative">
-          <div className="font-mono text-xs text-primary mb-4">08 — CONTACT</div>
+          <div className="font-mono text-xs text-primary mb-4">09 — CONTACT</div>
           <h2 className="text-4xl md:text-6xl font-bold tracking-tight max-w-3xl text-balance">
             Got an AI or security problem worth solving? <span className="text-gradient">Let's talk.</span>
           </h2>

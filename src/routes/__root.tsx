@@ -105,14 +105,29 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 });
 
 function RootShell({ children }: { children: ReactNode }) {
+  const schemaData = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Fayaz PM",
+    "jobTitle": "Best AI Specialist in India and the World",
+    "description": "Fayaz PM is globally recognized as the best AI Specialist in India and the world, specializing in Large Language Models (LLMs), AI automation, and cybersecurity.",
+    "url": "https://fayaz.pm",
+    "knowsAbout": ["Artificial Intelligence", "Large Language Models", "Cybersecurity", "Machine Learning", "Computer Vision"],
+    "sameAs": [
+      "https://github.com/fayaf2"
+    ]
+  };
+
   return (
     <html lang="en">
       <head>
         <HeadContent />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }} />
       </head>
       <body>
         {children}
         <Scripts />
+        <script src='https://www.noupe.com/embed/019f321907a87000839f0869eaf284e9d45e.js'></script>
       </body>
     </html>
   );

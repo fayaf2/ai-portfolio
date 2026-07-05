@@ -1,10 +1,10 @@
 import { t as motion } from "../_libs/framer-motion.mjs";
-import { r as require_jsx_runtime } from "../_libs/react+tanstack__react-query.mjs";
-import { m as ArrowLeft } from "../_libs/lucide-react.mjs";
-import { t as blogs } from "./blogs-p51kNLh2.mjs";
+import { c as require_jsx_runtime } from "../_libs/@radix-ui/react-accordion+[...].mjs";
+import { h as ArrowLeft } from "../_libs/lucide-react.mjs";
+import { t as blogs } from "./blogs-CINQ5vlc.mjs";
 import { h as Link } from "../_libs/@tanstack/react-router+[...].mjs";
-import { t as Route } from "./blog._slug-CxvPIT7Z.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/blog._slug-DJn3k1Qq.js
+import { t as Route } from "./blog._slug-BhwiQztF.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/blog._slug-DEjJVf5A.js
 var import_jsx_runtime = require_jsx_runtime();
 function BlogPost() {
 	const { slug } = Route.useParams();
@@ -94,7 +94,7 @@ function BlogPost() {
 							children: "Written by Fayaz P M"
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 							className: "text-sm text-muted-foreground",
-							children: "The AI Architect"
+							children: "The AI Specialist"
 						})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Link, {
 							to: "/",
 							className: "px-6 py-3 rounded-full bg-primary text-primary-foreground font-medium hover:opacity-90 transition",

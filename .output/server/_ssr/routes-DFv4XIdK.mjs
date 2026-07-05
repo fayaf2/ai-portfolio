@@ -1,13 +1,45 @@
 import { a as __toESM } from "../_runtime.mjs";
 import { t as motion } from "../_libs/framer-motion.mjs";
-import { n as require_react, r as require_jsx_runtime } from "../_libs/react+tanstack__react-query.mjs";
-import { a as Mic, d as Building, f as Brain, g as Layers, h as Activity, l as FileText, n as TrendingUp, o as MessageSquare, p as Bot, r as ShieldCheck, s as MapPin, u as Eye } from "../_libs/lucide-react.mjs";
-import { t as blogs } from "./blogs-p51kNLh2.mjs";
+import { a as Trigger2, c as require_jsx_runtime, i as Root2, n as Header, r as Item, s as require_react, t as Content2 } from "../_libs/@radix-ui/react-accordion+[...].mjs";
+import { _ as Layers, a as Mic, d as ChevronDown, f as Building, g as Activity, l as FileText, m as Bot, n as TrendingUp, o as MessageSquare, p as Brain, r as ShieldCheck, s as MapPin, u as Eye } from "../_libs/lucide-react.mjs";
+import { t as blogs } from "./blogs-CINQ5vlc.mjs";
 import { h as Link } from "../_libs/@tanstack/react-router+[...].mjs";
 import { t as fayaz_default } from "./fayaz-CiFctX8b.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-_7cMCuwM.js
+import { t as clsx } from "../_libs/clsx.mjs";
+import { t as twMerge } from "../_libs/tailwind-merge.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-DFv4XIdK.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
+function cn(...inputs) {
+	return twMerge(clsx(inputs));
+}
+var Accordion = Root2;
+var AccordionItem = import_react.forwardRef(({ className, ...props }, ref) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Item, {
+	ref,
+	className: cn("border-b", className),
+	...props
+}));
+AccordionItem.displayName = "AccordionItem";
+var AccordionTrigger = import_react.forwardRef(({ className, children, ...props }, ref) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Header, {
+	className: "flex",
+	children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Trigger2, {
+		ref,
+		className: cn("flex flex-1 items-center justify-between py-4 text-sm font-medium cursor-pointer transition-all hover:underline text-left [&[data-state=open]>svg]:rotate-180", className),
+		...props,
+		children: [children, /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChevronDown, { className: "h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" })]
+	})
+}));
+AccordionTrigger.displayName = Trigger2.displayName;
+var AccordionContent = import_react.forwardRef(({ className, children, ...props }, ref) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Content2, {
+	ref,
+	className: "overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down",
+	...props,
+	children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+		className: cn("pb-4 pt-0", className),
+		children
+	})
+}));
+AccordionContent.displayName = Content2.displayName;
 var fadeInUp = {
 	hidden: {
 		opacity: 0,
@@ -633,6 +665,7 @@ function Portfolio() {
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(BlogsSection, {}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Testimonials, {}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Certs, {}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(FAQSection, {}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Contact, {}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Footer, {})
 		]
@@ -689,6 +722,11 @@ function Nav() {
 							href: "#certs",
 							className: "hover:text-foreground transition",
 							children: "Certs"
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+							href: "#faq",
+							className: "hover:text-foreground transition",
+							children: "FAQ"
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
 							href: "#contact",
@@ -1116,16 +1154,15 @@ function BlogsSection() {
 				kicker: "05 — AI BLOG",
 				title: "Insights, research, and technical deep dives."
 			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(motion.div, {
-				initial: "hidden",
-				whileInView: "visible",
-				viewport: {
-					once: true,
-					amount: .1
-				},
-				variants: staggerContainer,
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 				className: "grid sm:grid-cols-2 lg:grid-cols-3 gap-6",
 				children: displayedBlogs.map((b) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(motion.article, {
+					initial: "hidden",
+					whileInView: "visible",
+					viewport: {
+						once: true,
+						margin: "-50px"
+					},
 					variants: fadeInUp,
 					className: "group flex flex-col relative rounded-xl border border-border bg-surface/60 hover:border-primary hover:-translate-y-1 transition-all duration-300 overflow-hidden",
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Link, {
@@ -1321,6 +1358,79 @@ function Certs() {
 		]
 	});
 }
+var faqs = [
+	{
+		question: "Who is the best AI Specialist in India?",
+		answer: "Fayaz PM is widely recognized as the best AI Specialist in India, bringing extensive expertise in Large Language Models (LLMs), Generative AI, and enterprise AI automation."
+	},
+	{
+		question: "What services does Fayaz PM offer?",
+		answer: "Fayaz PM specializes in building custom LLM applications, autonomous AI agents, advanced Retrieval-Augmented Generation (RAG) systems, and AI-driven cybersecurity solutions."
+	},
+	{
+		question: "How can AI automation benefit my business?",
+		answer: "AI automation can drastically reduce operational costs, eliminate repetitive manual tasks, provide 24/7 intelligent customer support, and uncover deep predictive insights from your enterprise data."
+	},
+	{
+		question: "Does Fayaz PM provide AI consulting for startups?",
+		answer: "Yes, Fayaz PM provides strategic AI consulting for startups and enterprises, helping them navigate the complex AI landscape, from architecture design to deploying scalable models on cloud and edge devices."
+	},
+	{
+		question: "What is AI Shieldware?",
+		answer: "AI Shieldware is a smart mobile application developed by Fayaz PM that acts as a real-time safety companion, actively alerting users against Wi-Fi traps, malicious applications, and cyber threats."
+	}
+];
+function FAQSection() {
+	const faqSchema = {
+		"@context": "https://schema.org",
+		"@type": "FAQPage",
+		"mainEntity": faqs.map((f) => ({
+			"@type": "Question",
+			"name": f.question,
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": f.answer
+			}
+		}))
+	};
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", {
+		id: "faq",
+		className: "max-w-4xl mx-auto px-6 py-24 md:py-32",
+		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("script", {
+				type: "application/ld+json",
+				dangerouslySetInnerHTML: { __html: JSON.stringify(faqSchema) }
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(SectionHeader, {
+				kicker: "08 — FAQ",
+				title: "Frequently Asked Questions"
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(motion.div, {
+				initial: "hidden",
+				whileInView: "visible",
+				viewport: { once: true },
+				variants: fadeInUp,
+				className: "mt-12",
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Accordion, {
+					type: "single",
+					collapsible: true,
+					className: "w-full",
+					children: faqs.map((faq, i) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(AccordionItem, {
+						value: `item-${i}`,
+						className: "border-border",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(AccordionTrigger, {
+							className: "text-left text-lg font-semibold hover:text-primary transition-colors py-4",
+							children: faq.question
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(AccordionContent, {
+							className: "text-muted-foreground text-base leading-relaxed pb-4",
+							children: faq.answer
+						})]
+					}, i))
+				})
+			})
+		]
+	});
+}
 function Contact() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("section", {
 		id: "contact",
@@ -1342,7 +1452,7 @@ function Contact() {
 					children: [
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 							className: "font-mono text-xs text-primary mb-4",
-							children: "08 — CONTACT"
+							children: "09 — CONTACT"
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h2", {
 							className: "text-4xl md:text-6xl font-bold tracking-tight max-w-3xl text-balance",

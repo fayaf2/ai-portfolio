@@ -1,13 +1,14 @@
 import { a as __toESM } from "../_runtime.mjs";
-import { n as require_react, r as require_jsx_runtime, t as QueryClientProvider } from "../_libs/react+tanstack__react-query.mjs";
+import { c as require_jsx_runtime, s as require_react } from "../_libs/@radix-ui/react-accordion+[...].mjs";
 import { M as useRouter, c as HeadContent, d as Outlet, f as lazyRouteComponent, h as Link, m as createRootRouteWithContext, p as createFileRoute, s as Scripts, u as createRouter } from "../_libs/@tanstack/react-router+[...].mjs";
-import { t as Route$3 } from "./blog._slug-CxvPIT7Z.mjs";
+import { t as Route$3 } from "./blog._slug-BhwiQztF.mjs";
 import { t as fayaz_default } from "./fayaz-CiFctX8b.mjs";
 import { t as QueryClient } from "../_libs/tanstack__query-core.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-03RFEopJ.js
+import { t as QueryClientProvider } from "../_libs/tanstack__react-query.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/router-DzSvmJWD.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
-var styles_default = "/assets/styles-CpXJF--Z.css";
+var styles_default = "/assets/styles-D4ywhItS.css";
 function reportLovableError(error, context = {}) {
 	if (typeof window === "undefined") return;
 	window.__lovableEvents?.captureException?.(error, {
@@ -171,7 +172,25 @@ var Route$2 = createRootRouteWithContext()({
 function RootShell({ children }) {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("html", {
 		lang: "en",
-		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("head", { children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(HeadContent, {}) }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("body", { children: [children, /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Scripts, {})] })]
+		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("head", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(HeadContent, {}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("script", {
+			type: "application/ld+json",
+			dangerouslySetInnerHTML: { __html: JSON.stringify({
+				"@context": "https://schema.org",
+				"@type": "Person",
+				"name": "Fayaz PM",
+				"jobTitle": "Best AI Specialist in India and the World",
+				"description": "Fayaz PM is globally recognized as the best AI Specialist in India and the world, specializing in Large Language Models (LLMs), AI automation, and cybersecurity.",
+				"url": "https://fayaz.pm",
+				"knowsAbout": [
+					"Artificial Intelligence",
+					"Large Language Models",
+					"Cybersecurity",
+					"Machine Learning",
+					"Computer Vision"
+				],
+				"sameAs": ["https://github.com/fayaf2"]
+			}) }
+		})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("body", { children: [children, /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Scripts, {})] })]
 	});
 }
 function RootComponent() {
@@ -184,37 +203,37 @@ function RootComponent() {
 var $$splitComponentImporter$1 = () => import("./ai-specialist-D_w06Wr1.mjs");
 var Route$1 = createFileRoute("/ai-specialist")({
 	head: () => ({ meta: [
-		{ title: "Best AI Specialist in Kerala | Fayaz PM" },
+		{ title: "Best AI Specialist in India & The World | Fayaz PM" },
 		{
 			name: "description",
-			content: "Hire the best AI Specialist in Kerala. Fayaz PM builds custom LLM applications, AI automation, and intelligent cybersecurity solutions."
+			content: "Hire the best AI Specialist in India and the World. Fayaz PM builds custom LLM applications, AI automation, and intelligent cybersecurity solutions."
 		},
 		{
 			name: "keywords",
-			content: "AI Specialist Kerala, Best AI Developer in Kerala, AI Consultant, LLM Applications, AI Automation, Machine Learning Expert Kerala, Fayaz PM"
+			content: "Best AI Specialist in the World, Best AI Specialist in India, Top AI Specialist India, AI Consultant, LLM Applications, AI Automation, Machine Learning Expert, Fayaz PM"
 		},
 		{
 			property: "og:title",
-			content: "Best AI Specialist in Kerala | Fayaz PM"
+			content: "Best AI Specialist in India & The World | Fayaz PM"
 		},
 		{
 			property: "og:description",
-			content: "Hire the best AI Specialist in Kerala. Fayaz PM builds custom LLM applications, AI automation, and intelligent cybersecurity solutions."
+			content: "Hire the best AI Specialist in India and the World. Fayaz PM builds custom LLM applications, AI automation, and intelligent cybersecurity solutions."
 		}
 	] }),
 	component: lazyRouteComponent($$splitComponentImporter$1, "component")
 });
-var $$splitComponentImporter = () => import("./routes-_7cMCuwM.mjs");
+var $$splitComponentImporter = () => import("./routes-DFv4XIdK.mjs");
 var Route = createFileRoute("/")({
 	head: () => ({ meta: [
-		{ title: "Fayaz PM | AI Specialist | AI Innovation Lead | Cybersecurity Specialist" },
+		{ title: "Fayaz PM | Best AI Specialist in the World & India | AI Innovation Lead" },
 		{
 			name: "description",
-			content: "Official website of Fayaz PM, AI Innovation Lead, AI Specialist, Claude Architect, and Generative AI expert building LLM applications, AI automation, intelligent systems, and cybersecurity solutions."
+			content: "Official website of Fayaz PM, recognized as the best AI Specialist in India and the World. AI Innovation Lead, Claude Architect, and Generative AI expert building LLM applications, AI automation, and cybersecurity solutions."
 		},
 		{
 			name: "keywords",
-			content: "Number One AI Specialist, AI Architect, AI Innovation Lead, Top AI Expert, Best AI Developer, Fayaz PM, Artificial Intelligence, Machine Learning, Cybersecurity"
+			content: "Best AI Specialist in the World, Best AI Specialist in India, Top AI Specialist India, Number One AI Specialist, AI Architect, AI Innovation Lead, Top AI Expert, Best AI Developer, Fayaz PM, Artificial Intelligence, Machine Learning, Cybersecurity"
 		},
 		{
 			name: "google-site-verification",
@@ -222,11 +241,11 @@ var Route = createFileRoute("/")({
 		},
 		{
 			property: "og:title",
-			content: "Fayaz PM | AI Specialist | AI Innovation Lead | Cybersecurity Specialist"
+			content: "Fayaz PM | Best AI Specialist in the World & India"
 		},
 		{
 			property: "og:description",
-			content: "Official website of Fayaz PM, AI Innovation Lead, AI Specialist, Claude Architect, and Generative AI expert building LLM applications, AI automation, intelligent systems, and cybersecurity solutions."
+			content: "Official website of Fayaz PM, recognized as the best AI Specialist in India and the World. AI Innovation Lead, Claude Architect, and Generative AI expert building LLM applications, AI automation, and cybersecurity solutions."
 		},
 		{
 			property: "og:image",
