@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import fayazUrl from "@/assets/fayaz.png";
+import { motion, Variants } from "framer-motion";
 import {
   Eye,
   Brain,
@@ -14,6 +15,17 @@ import {
   Bot,
   Layers
 } from "lucide-react";
+
+const fadeInUp: Variants = {
+  hidden: { opacity: 0, y: 40 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
+};
+
+const staggerContainer: Variants = {
+  hidden: { opacity: 0 },
+  visible: { opacity: 1, transition: { staggerChildren: 0.1 } },
+};
+
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -352,30 +364,40 @@ function Nav() {
 
 function Hero() {
   return (
-    <section id="top" className="relative max-w-7xl mx-auto px-6 pt-20 pb-24 md:pt-32 md:pb-40">
+    <section id="top" className="relative max-w-7xl mx-auto px-6 pt-20 pb-24 md:pt-32 md:pb-40 overflow-hidden">
       <div className="grid md:grid-cols-12 gap-12 items-center">
-        <div className="md:col-span-7 z-10">
-          <div className="text-3xl md:text-5xl font-bold text-foreground mb-4">
+        <motion.div 
+          initial="hidden" 
+          animate="visible" 
+          variants={staggerContainer} 
+          className="md:col-span-7 z-10"
+        >
+          <motion.div variants={fadeInUp} className="text-3xl md:text-5xl font-bold text-foreground mb-4">
             The AI Architect
-          </div>
-          <h1 className="text-6xl md:text-8xl lg:text-[7rem] font-bold leading-[1.05] tracking-tight">
+          </motion.div>
+          <motion.h1 variants={fadeInUp} className="text-6xl md:text-8xl lg:text-[7rem] font-bold leading-[1.05] tracking-tight">
             <span className="bg-gradient-to-r from-green-400 to-yellow-400 bg-clip-text text-transparent">Building the</span><br/>
             <span className="bg-gradient-to-r from-green-400 to-yellow-400 bg-clip-text text-transparent">Future's</span><br/>
             <span className="text-foreground">Smartest</span><br/>
             <span className="text-foreground">Systems.</span>
-          </h1>
-          <p className="mt-8 text-xl md:text-2xl text-muted-foreground max-w-xl">
+          </motion.h1>
+          <motion.p variants={fadeInUp} className="mt-8 text-xl md:text-2xl text-muted-foreground max-w-xl">
             Brilliant in AI. Relentless in Impact.
-          </p>
+          </motion.p>
           
-          <div className="mt-14 flex flex-wrap items-center gap-8 font-mono text-sm tracking-widest uppercase text-muted-foreground">
+          <motion.div variants={fadeInUp} className="mt-14 flex flex-wrap items-center gap-8 font-mono text-sm tracking-widest uppercase text-muted-foreground">
             <span className="flex items-center gap-2"><span className="text-green-500 text-lg">⚙</span> AI INNOVATOR</span>
             <span className="flex items-center gap-2"><span className="text-green-500 text-lg">⌘</span> PROBLEM SOLVER</span>
             <span className="flex items-center gap-2"><span className="text-green-500 text-lg">⚡</span> FUTURE BUILDER</span>
-          </div>
-        </div>
+          </motion.div>
+        </motion.div>
 
-        <div className="md:col-span-5 relative mt-20 md:mt-0 flex justify-end">
+        <motion.div 
+          initial={{ opacity: 0, scale: 0.9, rotate: -2 }}
+          animate={{ opacity: 1, scale: 1, rotate: 0 }}
+          transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
+          className="md:col-span-5 relative mt-20 md:mt-0 flex justify-end"
+        >
           <div className="relative w-full max-w-[450px]">
             {/* Top Right Labels */}
             <div className="absolute -top-8 md:-top-10 right-0 z-20 flex flex-wrap justify-end gap-2 md:gap-3 font-medium tracking-[0.15em] md:tracking-[0.2em] text-[10px] md:text-xs text-muted-foreground drop-shadow-sm w-max max-w-[90vw]">
@@ -405,7 +427,7 @@ function Hero() {
             
             <div className="absolute top-1/4 -left-10 size-64 rounded-full bg-green-500/10 blur-3xl pointer-events-none" />
           </div>
-        </div>
+        </motion.div>
       </div>
     </section>
   );
@@ -428,63 +450,87 @@ function Marquee() {
 
 function SectionHeader({ kicker, title }: { kicker: string; title: string }) {
   return (
-    <div className="mb-14">
+    <motion.div 
+      initial="hidden" 
+      whileInView="visible" 
+      viewport={{ once: true, amount: 0.2 }}
+      variants={fadeInUp} 
+      className="mb-14"
+    >
       <div className="font-mono text-xs text-primary mb-3">{kicker}</div>
       <h2 className="text-4xl md:text-5xl font-bold tracking-tight max-w-2xl text-balance">{title}</h2>
-    </div>
+    </motion.div>
   );
 }
 
 function About() {
   return (
-    <section id="about" className="max-w-7xl mx-auto px-6 py-24 md:py-32">
+    <section id="about" className="max-w-7xl mx-auto px-6 py-24 md:py-32 overflow-hidden">
       <SectionHeader kicker="01 — ABOUT" title="AI engineer, cybersecurity specialist, and relentless builder." />
-      <div className="grid md:grid-cols-2 gap-12 text-lg leading-relaxed text-muted-foreground">
-        <p>
+      <motion.div 
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.2 }}
+        variants={staggerContainer}
+        className="grid md:grid-cols-2 gap-12 text-lg leading-relaxed text-muted-foreground"
+      >
+        <motion.p variants={fadeInUp}>
           With strong command of Python, C++, Java, PHP and MySQL, I specialise in building
           intelligent systems that bridge AI with real-world applications. Over 5+ years across
           AI automation, <span className="text-foreground">LLMs, NLP, computer vision</span> and
           AI-SOC tooling — shipping voice assistants, document parsers, threat-detection systems
           and the occasional smart device.
-        </p>
-        <p>
+        </motion.p>
+        <motion.p variants={fadeInUp}>
           Beyond shipping, I run workshops on cybersecurity, ethical hacking, ML and modern AI
           toolchains for students and professionals. I've led teams under IEDC, IEEE and academic
           programs, and I'm always up for a conversation about a hard problem worth solving.
           Based in <span className="text-foreground">Kasaragod, India</span> · working out of
           <span className="text-foreground"> Dubai, UAE</span>.
-        </p>
-      </div>
+        </motion.p>
+      </motion.div>
     </section>
   );
 }
 
 function Experience() {
   return (
-    <section id="work" className="max-w-7xl mx-auto px-6 py-24 md:py-32">
+    <section id="work" className="max-w-7xl mx-auto px-6 py-24 md:py-32 overflow-hidden">
       <SectionHeader kicker="02 — EXPERIENCE" title="Selected work across AI, security, media and product." />
-      <ol className="relative border-l border-border ml-3">
+      <motion.ol 
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.1 }}
+        variants={staggerContainer}
+        className="relative border-l border-border ml-3"
+      >
         {experience.map((e, i) => (
-          <li key={i} className="pl-8 pb-12 last:pb-0 relative group">
+          <motion.li variants={fadeInUp} key={i} className="pl-8 pb-12 last:pb-0 relative group">
             <span className="absolute -left-[7px] top-1.5 size-3 rounded-full bg-primary glow-primary" />
             <div className="font-mono text-xs text-muted-foreground">{e.year}</div>
             <h3 className="text-2xl font-semibold mt-2 group-hover:text-primary transition">{e.role}</h3>
             <div className="text-accent text-sm mt-1">{e.org}</div>
             <p className="mt-3 text-muted-foreground max-w-2xl">{e.desc}</p>
-          </li>
+          </motion.li>
         ))}
-      </ol>
+      </motion.ol>
     </section>
   );
 }
 
 function Expertise() {
   return (
-    <section id="expertise" className="max-w-7xl mx-auto px-6 py-24 md:py-32">
+    <section id="expertise" className="max-w-7xl mx-auto px-6 py-24 md:py-32 overflow-hidden">
       <SectionHeader kicker="03 — EXPERTISE & TECHNOLOGIES" title="AI/ML models and technologies I've trained and integrated." />
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+      <motion.div 
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.1 }}
+        variants={staggerContainer}
+        className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"
+      >
         {expertiseData.map((category) => (
-          <div key={category.category} className="rounded-xl border border-border bg-surface/40 p-6 hover:border-primary transition-colors flex flex-col">
+          <motion.div variants={fadeInUp} key={category.category} className="rounded-xl border border-border bg-surface/40 p-6 hover:border-primary transition-colors flex flex-col">
             <div className="flex items-center gap-3 mb-5 border-b border-border/50 pb-4">
               <div className="flex-shrink-0 text-primary">{category.icon}</div>
               <h3 className="text-base font-semibold leading-tight">{category.category}</h3>
@@ -497,22 +543,28 @@ function Expertise() {
                 </li>
               ))}
             </ul>
-          </div>
+          </motion.div>
         ))}
-      </div>
+      </motion.div>
     </section>
   );
 }
 
 function Projects() {
   return (
-    <section id="projects" className="max-w-7xl mx-auto px-6 py-24 md:py-32">
+    <section id="projects" className="max-w-7xl mx-auto px-6 py-24 md:py-32 overflow-hidden">
       <SectionHeader kicker="04 — PROJECTS" title="Things I've built. Most live, some experimental." />
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <motion.div 
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.1 }}
+        variants={staggerContainer}
+        className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
+      >
         {projects.map((p) => {
           const mainLink = p.github && p.github !== "#" ? p.github : (p.href !== "#" ? p.href : undefined);
           return (
-            <article key={p.name} className="group flex flex-col relative rounded-xl border border-border bg-surface/60 hover:border-primary hover:-translate-y-1 transition-all duration-300 overflow-hidden">
+            <motion.article variants={fadeInUp} key={p.name} className="group flex flex-col relative rounded-xl border border-border bg-surface/60 hover:border-primary hover:-translate-y-1 transition-all duration-300 overflow-hidden">
               {p.image && (
                 <a href={mainLink || "#"} target={mainLink ? "_blank" : undefined} rel="noreferrer" className="relative aspect-[16/9] w-full overflow-hidden border-b border-border block">
                   <img src={p.image} alt={p.name} className="absolute inset-0 size-full object-cover group-hover:scale-105 transition duration-500" />
@@ -545,19 +597,25 @@ function Projects() {
                   )}
                 </div>
               </div>
-            </article>
+            </motion.article>
           );
         })}
-      </div>
+      </motion.div>
     </section>
   );
 }
 
 function Testimonials() {
   return (
-    <section id="press" className="max-w-7xl mx-auto px-6 py-24 md:py-32">
+    <section id="press" className="max-w-7xl mx-auto px-6 py-24 md:py-32 overflow-hidden">
       <SectionHeader kicker="05 — PRESS & TESTIMONIALS" title="What media and the community say." />
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <motion.div 
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.1 }}
+        variants={staggerContainer}
+        className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"
+      >
         {testimonials.map((t) => {
           const href =
             t.type === "video"
@@ -568,7 +626,8 @@ function Testimonials() {
               ? `https://i.ytimg.com/vi/${t.videoId}/hqdefault.jpg`
               : t.image!;
           return (
-            <figure
+            <motion.figure
+              variants={fadeInUp}
               key={t.title}
               className="group rounded-xl border border-border bg-surface/60 overflow-hidden hover:border-primary transition flex flex-col"
             >
@@ -601,10 +660,10 @@ function Testimonials() {
                 <h3 className="font-semibold text-foreground mb-1.5">{t.title}</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">{t.body}</p>
               </figcaption>
-            </figure>
+            </motion.figure>
           );
         })}
-      </div>
+      </motion.div>
     </section>
   );
 }
@@ -612,18 +671,30 @@ function Testimonials() {
 
 function Certs() {
   return (
-    <section id="certs" className="max-w-7xl mx-auto px-6 py-24 md:py-32">
+    <section id="certs" className="max-w-7xl mx-auto px-6 py-24 md:py-32 overflow-hidden">
       <SectionHeader kicker="06 — CERTIFICATIONS" title="Continually learning, formally and otherwise." />
-      <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-3">
+      <motion.div 
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.1 }}
+        variants={staggerContainer}
+        className="grid sm:grid-cols-2 md:grid-cols-4 gap-3"
+      >
         {certs.map((c) => (
-          <div key={c.name} className="rounded-lg border border-border p-5 bg-surface/40 hover:bg-surface transition">
+          <motion.div variants={fadeInUp} key={c.name} className="rounded-lg border border-border p-5 bg-surface/40 hover:bg-surface transition">
             <div className="font-mono text-[10px] text-primary mb-2">{c.year}</div>
             <div className="font-semibold leading-tight">{c.name}</div>
             <div className="text-xs text-muted-foreground mt-1">{c.org}</div>
-          </div>
+          </motion.div>
         ))}
-      </div>
-      <div className="mt-10 rounded-xl border border-border p-6 bg-surface/40">
+      </motion.div>
+      <motion.div 
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.2 }}
+        variants={fadeInUp}
+        className="mt-10 rounded-xl border border-border p-6 bg-surface/40"
+      >
         <div className="font-mono text-xs text-primary mb-3">EDUCATION</div>
         <div className="grid sm:grid-cols-2 gap-6">
           <div>
@@ -635,15 +706,21 @@ function Certs() {
             <div className="text-sm text-muted-foreground">Jobaaj Learnings · Nov 2024</div>
           </div>
         </div>
-      </div>
+      </motion.div>
     </section>
   );
 }
 
 function Contact() {
   return (
-    <section id="contact" className="max-w-7xl mx-auto px-6 py-24 md:py-32">
-      <div className="relative rounded-3xl border border-border bg-surface/60 p-10 md:p-16 overflow-hidden noise">
+    <section id="contact" className="max-w-7xl mx-auto px-6 py-24 md:py-32 overflow-hidden">
+      <motion.div 
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.2 }}
+        variants={fadeInUp}
+        className="relative rounded-3xl border border-border bg-surface/60 p-10 md:p-16 overflow-hidden noise"
+      >
         <div className="absolute -top-20 -right-20 size-80 rounded-full bg-primary/20 blur-3xl" />
         <div className="absolute -bottom-20 -left-20 size-80 rounded-full bg-accent/15 blur-3xl" />
         <div className="relative">
@@ -673,7 +750,7 @@ function Contact() {
             </a>
           </div>
         </div>
-      </div>
+      </motion.div>
     </section>
   );
 }
