@@ -15,7 +15,7 @@ export const blogs: Blog[] = [
     summary: "How LLMs have transitioned from general-purpose assistants to specialized enterprise tools.",
     date: "Oct 12, 2025",
     tag: "LLMs",
-    image: "https://picsum.photos/seed/evolution-of-llms/800/400",
+    image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>The year 2025 has marked a monumental shift in how we perceive and deploy Large Language Models (LLMs). Moving past the novelty of general-purpose chatbots, the industry has aggressively pivoted towards highly specialized, domain-specific models.</p>
       <br/>
@@ -34,7 +34,7 @@ export const blogs: Blog[] = [
     summary: "A deep dive into mitigating prompt injection attacks in autonomous AI workflows.",
     date: "Sep 28, 2025",
     tag: "Cybersecurity",
-    image: "https://picsum.photos/seed/securing-ai-agents/800/400",
+    image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>As AI agents gain autonomy to interact with APIs, send emails, and modify databases, they become prime targets for attackers. The most prevalent threat? Prompt Injection.</p>
       <br/>
@@ -57,7 +57,7 @@ export const blogs: Blog[] = [
     summary: "Performance benchmarks and edge deployment strategies for the latest YOLO architecture.",
     date: "Sep 15, 2025",
     tag: "Computer Vision",
-    image: "https://picsum.photos/seed/yolo-object-detection/800/400",
+    image: "https://images.unsplash.com/photo-1555255707-c07966088b7b?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>The YOLO (You Only Look Once) family has reached its 11th iteration, bringing unprecedented speed and accuracy to real-time object detection tasks.</p>
       <br/>
@@ -76,7 +76,7 @@ export const blogs: Blog[] = [
     summary: "Overcoming hallucination and improving retrieval accuracy in enterprise RAG pipelines.",
     date: "Aug 30, 2025",
     tag: "Generative AI",
-    image: "https://picsum.photos/seed/building-rag-systems/800/400",
+    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>Retrieval-Augmented Generation (RAG) is the definitive solution for grounding LLMs in reality. However, a naive RAG implementation often yields poor results, suffering from irrelevant retrievals and hallucinations.</p>
       <br/>
@@ -96,7 +96,7 @@ export const blogs: Blog[] = [
     summary: "How AI playbooks are drastically reducing incident response times in security operations.",
     date: "Aug 14, 2025",
     tag: "Security AI",
-    image: "https://picsum.photos/seed/ai-in-soc/800/400",
+    image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>Security Operations Centers (SOCs) are drowning in alerts. Alert fatigue is a massive vulnerability, leading to critical threats being overlooked. AI is changing this dynamic.</p>
       <br/>
@@ -115,7 +115,7 @@ export const blogs: Blog[] = [
     summary: "Extracting structured JSON from unstructured PDFs and images using multimodal models.",
     date: "Jul 22, 2025",
     tag: "Document AI",
-    image: "https://picsum.photos/seed/document-parsing-gemini/800/400",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>Legacy OCR systems rely on rigid templates. If a vendor changes their invoice layout, the parsing pipeline breaks. Gemini 2.0's multimodal capabilities have solved this problem entirely.</p>
       <br/>
@@ -134,7 +134,7 @@ export const blogs: Blog[] = [
     summary: "Challenges and solutions for running complex models on STM32 and Raspberry Pi.",
     date: "Jul 05, 2025",
     tag: "Edge AI",
-    image: "https://picsum.photos/seed/edge-ai-deployment/800/400",
+    image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>Cloud AI is powerful, but it suffers from latency, bandwidth constraints, and privacy concerns. The solution is moving computation to the edge.</p>
       <br/>
@@ -151,7 +151,7 @@ export const blogs: Blog[] = [
     summary: "Analyzing the rapid progression of TTS models and the tools needed to detect audio deepfakes.",
     date: "Jun 19, 2025",
     tag: "Speech AI",
-    image: "https://picsum.photos/seed/voice-cloning-ethics/800/400",
+    image: "https://images.unsplash.com/photo-1592478411213-6153e4ebc07d?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>Text-to-Speech (TTS) models can now clone a human voice with perfect emotion and cadence using just three seconds of audio. The ethical implications are staggering.</p>
       <br/>
@@ -170,7 +170,7 @@ export const blogs: Blog[] = [
     summary: "Exploring the Python ecosystem's dominance and the rise of fast alternatives like Rust.",
     date: "Jun 02, 2025",
     tag: "Software Engineering",
-    image: "https://picsum.photos/seed/python-king-of-ai/800/400",
+    image: "https://images.unsplash.com/photo-1542831371-29b0f74f9713?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>Despite being notoriously slow compared to compiled languages like C++ and Rust, Python remains the undisputed king of Artificial Intelligence and Machine Learning. Why?</p>
       <br/>
@@ -187,7 +187,7 @@ export const blogs: Blog[] = [
     summary: "Integrating AI-driven anomaly detection into zero-trust network frameworks.",
     date: "May 20, 2025",
     tag: "Cybersecurity",
-    image: "https://picsum.photos/seed/zero-trust-ai/800/400",
+    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>The traditional perimeter defense model is dead. Zero-Trust Architecture operates on a simple principle: trust no one, verify everything. AI is taking this to the next level.</p>
       <br/>
@@ -204,7 +204,7 @@ export const blogs: Blog[] = [
     summary: "A practical guide to efficient model adaptation using Low-Rank Adaptation.",
     date: "May 08, 2025",
     tag: "LLMs",
-    image: "https://picsum.photos/seed/finetuning-lora/800/400",
+    image: "https://images.unsplash.com/photo-1591405351990-4726e331f141?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>Full fine-tuning of models with billions of parameters requires massive GPU clusters. Low-Rank Adaptation (LoRA) revolutionized this process.</p>
       <br/>
@@ -221,7 +221,7 @@ export const blogs: Blog[] = [
     summary: "How generative AI is breaking down barriers for visually and hearing-impaired users.",
     date: "Apr 25, 2025",
     tag: "Assistive AI",
-    image: "https://picsum.photos/seed/ai-accessibility/800/400",
+    image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>One of the most profound impacts of AI is its ability to bridge accessibility gaps, creating a more inclusive digital world.</p>
       <br/>
@@ -238,7 +238,7 @@ export const blogs: Blog[] = [
     summary: "Orchestrating multi-agent systems and custom tools with LangChain and LangGraph.",
     date: "Apr 11, 2025",
     tag: "AI Agents",
-    image: "https://picsum.photos/seed/mastering-langchain/800/400",
+    image: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>Building a chatbot is easy. Building a multi-agent system that can autonomously research, write, and execute code requires a robust orchestration framework.</p>
       <br/>
@@ -255,7 +255,7 @@ export const blogs: Blog[] = [
     summary: "Understanding how attackers manipulate model inputs to force incorrect predictions.",
     date: "Mar 29, 2025",
     tag: "Security AI",
-    image: "https://picsum.photos/seed/adversarial-ml/800/400",
+    image: "https://images.unsplash.com/photo-1510511459019-5d0197411ed6?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>Adversarial Machine Learning is a fascinating and terrifying field. It involves manipulating an AI's inputs in ways that are imperceptible to humans but catastrophic for the model.</p>
       <br/>
@@ -272,7 +272,7 @@ export const blogs: Blog[] = [
     summary: "Best practices for asynchronous endpoints, batching, and deploying AI models in production.",
     date: "Mar 15, 2025",
     tag: "Backend",
-    image: "https://picsum.photos/seed/fastapi-microservices/800/400",
+    image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>FastAPI has become the default framework for deploying machine learning models in Python. Its asynchronous nature and automatic OpenAPI documentation make it unparalleled.</p>
       <br/>
@@ -289,7 +289,7 @@ export const blogs: Blog[] = [
     summary: "The shift towards models that seamlessly process text, audio, images, and video simultaneously.",
     date: "Feb 28, 2025",
     tag: "Research",
-    image: "https://picsum.photos/seed/multimodal-ai/800/400",
+    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>Human intelligence does not operate in text alone; we process sight, sound, and language simultaneously. AI is finally catching up.</p>
       <br/>
@@ -305,7 +305,7 @@ export const blogs: Blog[] = [
     summary: "Using Named Entity Recognition to automatically redact sensitive information in enterprise chat apps.",
     date: "Feb 10, 2025",
     tag: "NLP",
-    image: "https://picsum.photos/seed/pii-nlp-models/800/400",
+    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>As enterprises adopt internal LLMs, the risk of employees accidentally pasting Personally Identifiable Information (PII) or trade secrets into chat prompts is a massive compliance risk.</p>
       <br/>
@@ -321,7 +321,7 @@ export const blogs: Blog[] = [
     summary: "Transitioning traditional BI dashboards into proactive, AI-driven forecasting engines.",
     date: "Jan 22, 2025",
     tag: "Data Science",
-    image: "https://picsum.photos/seed/predictive-ai/800/400",
+    image: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>Business Intelligence (BI) dashboards are rear-view mirrors; they tell you what happened yesterday. Predictive AI acts as the headlights, showing you what will happen tomorrow.</p>
       <br/>
@@ -337,7 +337,7 @@ export const blogs: Blog[] = [
     summary: "Cost analysis and optimization strategies when relying on OpenAI and Anthropic APIs.",
     date: "Jan 05, 2025",
     tag: "Strategy",
-    image: "https://picsum.photos/seed/economics-of-api-ai/800/400",
+    image: "https://images.unsplash.com/photo-1523961131990-5ea7c6145d84?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>Building products on top of large proprietary APIs is incredibly fast, but the token costs scale aggressively as your user base grows.</p>
       <br/>
@@ -353,7 +353,7 @@ export const blogs: Blog[] = [
     summary: "Lessons learned from building and launching an AI-powered personal safety app on the Play Store.",
     date: "Dec 18, 2024",
     tag: "Founder Story",
-    image: "https://picsum.photos/seed/ai-shieldware-journey/800/400",
+    image: "https://images.unsplash.com/photo-1614064641913-a520faff3eb0?q=80&w=800&auto=format&fit=crop",
     content: `
       <p>Building an app from scratch and taking it to the Google Play Store is an intense journey. AI Shieldware was born out of a desire to put robust security tools into the hands of everyday users.</p>
       <br/>
