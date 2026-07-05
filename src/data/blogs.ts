@@ -15,7 +15,7 @@ export const blogs: Blog[] = [
     summary: "How LLMs have transitioned from general-purpose assistants to specialized enterprise tools.",
     date: "Oct 12, 2025",
     tag: "LLMs",
-    image: "https://image.pollinations.ai/prompt/The%20Evolution%20of%20Large%20Language%20Models%20in%202025%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>The Evolution of Large Language Models in 2025</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach LLMs. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -48,7 +48,7 @@ export const blogs: Blog[] = [
     summary: "A deep dive into mitigating prompt injection attacks in autonomous AI workflows.",
     date: "Sep 28, 2025",
     tag: "Cybersecurity",
-    image: "https://image.pollinations.ai/prompt/Securing%20AI%20Agents%20Against%20Prompt%20Injection%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Securing AI Agents Against Prompt Injection</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Cybersecurity. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -85,7 +85,7 @@ export const blogs: Blog[] = [
     summary: "Performance benchmarks and edge deployment strategies for the latest YOLO architecture.",
     date: "Sep 15, 2025",
     tag: "Computer Vision",
-    image: "https://image.pollinations.ai/prompt/Real-time%20Object%20Detection%20with%20YOLOv11%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1555255707-c07966088b7b?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Real-time Object Detection with YOLOv11</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Computer Vision. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -118,7 +118,7 @@ export const blogs: Blog[] = [
     summary: "Overcoming hallucination and improving retrieval accuracy in enterprise RAG pipelines.",
     date: "Aug 30, 2025",
     tag: "Generative AI",
-    image: "https://image.pollinations.ai/prompt/Building%20RAG%20Systems%20That%20Actually%20Work%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Building RAG Systems That Actually Work</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Generative AI. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -152,7 +152,7 @@ export const blogs: Blog[] = [
     summary: "How AI playbooks are drastically reducing incident response times in security operations.",
     date: "Aug 14, 2025",
     tag: "Security AI",
-    image: "https://image.pollinations.ai/prompt/The%20Role%20of%20AI%20in%20Modern%20SOC%20Operations%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>The Role of AI in Modern SOC Operations</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Security AI. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -185,7 +185,7 @@ export const blogs: Blog[] = [
     summary: "Extracting structured JSON from unstructured PDFs and images using multimodal models.",
     date: "Jul 22, 2025",
     tag: "Document AI",
-    image: "https://image.pollinations.ai/prompt/Automated%20Document%20Parsing%20with%20Gemini%202.0%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Automated Document Parsing with Gemini 2.0</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Document AI. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -218,7 +218,7 @@ export const blogs: Blog[] = [
     summary: "Challenges and solutions for running complex models on STM32 and Raspberry Pi.",
     date: "Jul 05, 2025",
     tag: "Edge AI",
-    image: "https://image.pollinations.ai/prompt/Deploying%20AI%20Models%20on%20the%20Edge%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Deploying AI Models on the Edge</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Edge AI. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -249,7 +249,7 @@ export const blogs: Blog[] = [
     summary: "Analyzing the rapid progression of TTS models and the tools needed to detect audio deepfakes.",
     date: "Jun 19, 2025",
     tag: "Speech AI",
-    image: "https://image.pollinations.ai/prompt/Voice%20Cloning%20Ethics%20and%20Detection%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1592478411213-6153e4ebc07d?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Voice Cloning Ethics and Detection</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Speech AI. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -282,7 +282,7 @@ export const blogs: Blog[] = [
     summary: "Exploring the Python ecosystem's dominance and the rise of fast alternatives like Rust.",
     date: "Jun 02, 2025",
     tag: "Software Engineering",
-    image: "https://image.pollinations.ai/prompt/Why%20Python%20Remains%20the%20King%20of%20AI%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1542831371-29b0f74f9713?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Why Python Remains the King of AI</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Software Engineering. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -313,7 +313,7 @@ export const blogs: Blog[] = [
     summary: "Integrating AI-driven anomaly detection into zero-trust network frameworks.",
     date: "May 20, 2025",
     tag: "Cybersecurity",
-    image: "https://image.pollinations.ai/prompt/Zero-Trust%20Architecture%20in%20the%20Age%20of%20AI%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Zero-Trust Architecture in the Age of AI</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Cybersecurity. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -344,7 +344,7 @@ export const blogs: Blog[] = [
     summary: "A practical guide to efficient model adaptation using Low-Rank Adaptation.",
     date: "May 08, 2025",
     tag: "LLMs",
-    image: "https://image.pollinations.ai/prompt/Fine-Tuning%20Open%20Source%20LLMs%20via%20LoRA%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1591405351990-4726e331f141?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Fine-Tuning Open Source LLMs via LoRA</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach LLMs. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -375,7 +375,7 @@ export const blogs: Blog[] = [
     summary: "How generative AI is breaking down barriers for visually and hearing-impaired users.",
     date: "Apr 25, 2025",
     tag: "Assistive AI",
-    image: "https://image.pollinations.ai/prompt/AI-Powered%20Accessibility%20Tools%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>AI-Powered Accessibility Tools</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Assistive AI. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -406,7 +406,7 @@ export const blogs: Blog[] = [
     summary: "Orchestrating multi-agent systems and custom tools with LangChain and LangGraph.",
     date: "Apr 11, 2025",
     tag: "AI Agents",
-    image: "https://image.pollinations.ai/prompt/Mastering%20LangChain%20for%20Complex%20Workflows%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Mastering LangChain for Complex Workflows</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach AI Agents. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -437,7 +437,7 @@ export const blogs: Blog[] = [
     summary: "Understanding how attackers manipulate model inputs to force incorrect predictions.",
     date: "Mar 29, 2025",
     tag: "Security AI",
-    image: "https://image.pollinations.ai/prompt/The%20Threat%20of%20Adversarial%20Machine%20Learning%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1510511459019-5d0197411ed6?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>The Threat of Adversarial Machine Learning</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Security AI. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -468,7 +468,7 @@ export const blogs: Blog[] = [
     summary: "Best practices for asynchronous endpoints, batching, and deploying AI models in production.",
     date: "Mar 15, 2025",
     tag: "Backend",
-    image: "https://image.pollinations.ai/prompt/Scaling%20FastAPI%20for%20AI%20Microservices%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Scaling FastAPI for AI Microservices</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Backend. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -499,7 +499,7 @@ export const blogs: Blog[] = [
     summary: "The shift towards models that seamlessly process text, audio, images, and video simultaneously.",
     date: "Feb 28, 2025",
     tag: "Research",
-    image: "https://image.pollinations.ai/prompt/Multimodal%20AI%3A%20Beyond%20Text%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Multimodal AI: Beyond Text</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Research. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -529,7 +529,7 @@ export const blogs: Blog[] = [
     summary: "Using Named Entity Recognition to automatically redact sensitive information in enterprise chat apps.",
     date: "Feb 10, 2025",
     tag: "NLP",
-    image: "https://image.pollinations.ai/prompt/Protecting%20PII%20with%20NLP%20Models%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>Protecting PII with NLP Models</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach NLP. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -559,7 +559,7 @@ export const blogs: Blog[] = [
     summary: "Transitioning traditional BI dashboards into proactive, AI-driven forecasting engines.",
     date: "Jan 22, 2025",
     tag: "Data Science",
-    image: "https://image.pollinations.ai/prompt/From%20Analytics%20to%20Predictive%20AI%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>From Analytics to Predictive AI</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Data Science. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -589,7 +589,7 @@ export const blogs: Blog[] = [
     summary: "Cost analysis and optimization strategies when relying on OpenAI and Anthropic APIs.",
     date: "Jan 05, 2025",
     tag: "Strategy",
-    image: "https://image.pollinations.ai/prompt/The%20Economics%20of%20API-Driven%20AI%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1523961131990-5ea7c6145d84?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>The Economics of API-Driven AI</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Strategy. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
@@ -619,7 +619,7 @@ export const blogs: Blog[] = [
     summary: "Lessons learned from building and launching an AI-powered personal safety app on the Play Store.",
     date: "Mar 28, 2025",
     tag: "Founder Story",
-    image: "https://image.pollinations.ai/prompt/My%20Journey%20Building%20'AI%20Shieldware'%20high%20quality%20cinematic%20tech%20photography?width=800&height=400&nologo=true",
+    image: "https://images.unsplash.com/photo-1614064641913-a520faff3eb0?q=80&w=800&auto=format&fit=crop",
     content: `
       <p class="text-lg leading-relaxed text-foreground/90">The landscape of <strong>My Journey Building 'AI Shieldware'</strong> is rapidly evolving. In 2025, we are seeing unprecedented growth in this sector, fundamentally changing how enterprises approach Founder Story. As organizations scale their digital footprints, the demand for robust, intelligent solutions has never been higher.</p>
       <br/>
