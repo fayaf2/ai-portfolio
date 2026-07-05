@@ -1,5 +1,19 @@
 import { createFileRoute } from "@tanstack/react-router";
 import fayazUrl from "@/assets/fayaz.png";
+import {
+  Eye,
+  Brain,
+  FileText,
+  Mic,
+  ShieldCheck,
+  MessageSquare,
+  TrendingUp,
+  MapPin,
+  Building,
+  Activity,
+  Bot,
+  Layers
+} from "lucide-react";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -152,7 +166,7 @@ const certs = [
 const expertiseData = [
   {
     category: "Computer Vision",
-    icon: "🤖",
+    icon: <Eye className="w-8 h-8" />,
     items: [
       "YOLOv2 – Object Detection",
       "Custom Object Detection Pipeline",
@@ -161,7 +175,7 @@ const expertiseData = [
   },
   {
     category: "Large Language Models (LLMs)",
-    icon: "🧠",
+    icon: <Brain className="w-8 h-8" />,
     items: [
       "Google Gemini API",
       "Vulnerability Assessment (VAPT/AVAPT)",
@@ -175,7 +189,7 @@ const expertiseData = [
   },
   {
     category: "Document AI",
-    icon: "📄",
+    icon: <FileText className="w-8 h-8" />,
     items: [
       "DOCX Analysis Model",
       "PDF Processing Pipeline",
@@ -186,7 +200,7 @@ const expertiseData = [
   },
   {
     category: "Speech AI",
-    icon: "🎙️",
+    icon: <Mic className="w-8 h-8" />,
     items: [
       "Speech Recognition",
       "Speech-to-Text (STT)",
@@ -197,7 +211,7 @@ const expertiseData = [
   },
   {
     category: "Cybersecurity AI",
-    icon: "🔐",
+    icon: <ShieldCheck className="w-8 h-8" />,
     items: [
       "AI Vulnerability Assessment",
       "AI Pentest Report Analyzer",
@@ -214,7 +228,7 @@ const expertiseData = [
   },
   {
     category: "NLP Models",
-    icon: "📊",
+    icon: <MessageSquare className="w-8 h-8" />,
     items: [
       "Named Entity Recognition (PII Detection)",
       "Text Classification",
@@ -226,7 +240,7 @@ const expertiseData = [
   },
   {
     category: "Prediction / Analytics",
-    icon: "📈",
+    icon: <TrendingUp className="w-8 h-8" />,
     items: [
       "Property Valuation AI",
       "Rental Price Prediction",
@@ -237,7 +251,7 @@ const expertiseData = [
   },
   {
     category: "Mapping & Location AI",
-    icon: "🌍",
+    icon: <MapPin className="w-8 h-8" />,
     items: [
       "Google Maps Location Processing",
       "Geolocation Analysis",
@@ -246,7 +260,7 @@ const expertiseData = [
   },
   {
     category: "Real Estate AI",
-    icon: "🏠",
+    icon: <Building className="w-8 h-8" />,
     items: [
       "Smart Property Search",
       "AI Property Recommendation",
@@ -256,7 +270,7 @@ const expertiseData = [
   },
   {
     category: "Assistive AI",
-    icon: "🦾",
+    icon: <Activity className="w-8 h-8" />,
     items: [
       "Voice-controlled Disability Assistant",
       "Helping Mode",
@@ -267,7 +281,7 @@ const expertiseData = [
   },
   {
     category: "AI Agents",
-    icon: "🛠️",
+    icon: <Bot className="w-8 h-8" />,
     items: [
       "E Voice Assistant",
       "Jarvis-like Desktop Assistant",
@@ -277,7 +291,7 @@ const expertiseData = [
   },
   {
     category: "Models & Libraries Used",
-    icon: "📚",
+    icon: <Layers className="w-8 h-8" />,
     items: [
       "YOLOv2",
       "Google Gemini API",
@@ -472,7 +486,7 @@ function Expertise() {
         {expertiseData.map((category) => (
           <div key={category.category} className="rounded-xl border border-border bg-surface/40 p-6 hover:border-primary transition-colors flex flex-col">
             <div className="flex items-center gap-3 mb-5 border-b border-border/50 pb-4">
-              <span className="text-3xl filter drop-shadow-sm">{category.icon}</span>
+              <div className="flex-shrink-0 text-primary">{category.icon}</div>
               <h3 className="text-base font-semibold leading-tight">{category.category}</h3>
             </div>
             <ul className="space-y-3 text-sm text-muted-foreground flex-1">
@@ -495,45 +509,45 @@ function Projects() {
     <section id="projects" className="max-w-7xl mx-auto px-6 py-24 md:py-32">
       <SectionHeader kicker="04 — PROJECTS" title="Things I've built. Most live, some experimental." />
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {projects.map((p) => (
-          <article key={p.name} className="group flex flex-col relative rounded-xl border border-border bg-surface/60 hover:border-primary hover:-translate-y-1 transition-all duration-300 overflow-hidden">
-            {p.image && (
-              <div className="relative aspect-[16/9] w-full overflow-hidden border-b border-border">
-                <img src={p.image} alt={p.name} className="absolute inset-0 size-full object-cover group-hover:scale-105 transition duration-500" />
-              </div>
-            )}
-            <div className="p-6 flex flex-col flex-1">
-              <div className="flex items-start justify-between mb-4">
-                <div className="font-mono text-[10px] text-primary uppercase tracking-wider">{p.tag}</div>
-                <div className="flex gap-3">
-                  {p.github && p.github !== "#" && (
-                    <a href={p.github} target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition" title="GitHub">
-                      <svg viewBox="0 0 24 24" fill="currentColor" className="size-4">
-                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                      </svg>
+        {projects.map((p) => {
+          const mainLink = p.github && p.github !== "#" ? p.github : (p.href !== "#" ? p.href : undefined);
+          return (
+            <article key={p.name} className="group flex flex-col relative rounded-xl border border-border bg-surface/60 hover:border-primary hover:-translate-y-1 transition-all duration-300 overflow-hidden">
+              {p.image && (
+                <a href={mainLink || "#"} target={mainLink ? "_blank" : undefined} rel="noreferrer" className="relative aspect-[16/9] w-full overflow-hidden border-b border-border block">
+                  <img src={p.image} alt={p.name} className="absolute inset-0 size-full object-cover group-hover:scale-105 transition duration-500" />
+                </a>
+              )}
+              <div className="p-6 flex flex-col flex-1">
+                <div className="flex items-start justify-between mb-4">
+                  <div className="font-mono text-[10px] text-primary uppercase tracking-wider">{p.tag}</div>
+                </div>
+                <h3 className="text-xl font-semibold mb-2">{p.name}</h3>
+                <p className="text-sm text-muted-foreground mb-5 leading-relaxed">{p.desc}</p>
+                <div className="flex flex-wrap gap-1.5 mb-6">
+                  {p.stack.map((s) => (
+                    <span key={s} className="text-[10px] font-mono px-2 py-1 rounded bg-surface-2 text-muted-foreground border border-border">{s}</span>
+                  ))}
+                </div>
+                
+                <div className="flex justify-between items-center mt-auto">
+                  {p.href && p.href !== "#" ? (
+                    <a href={p.href} target="_blank" rel="noreferrer" className="bg-surface-2 px-4 py-1 rounded text-sm text-foreground hover:bg-border transition">
+                      Visit
                     </a>
+                  ) : (
+                    <div /> 
                   )}
-                  {p.href && p.href !== "#" && (
-                    <a href={p.href} target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition" title="Visit">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="size-4">
-                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-                        <polyline points="15 3 21 3 21 9" />
-                        <line x1="10" y1="14" x2="21" y2="3" />
-                      </svg>
+                  {p.github && p.github !== "#" && (
+                    <a href={p.github} target="_blank" rel="noreferrer" className="bg-primary text-primary-foreground px-4 py-1 rounded text-sm hover:opacity-90 transition">
+                      GitHub
                     </a>
                   )}
                 </div>
               </div>
-              <h3 className="text-xl font-semibold mb-2">{p.name}</h3>
-              <p className="text-sm text-muted-foreground mb-5 leading-relaxed">{p.desc}</p>
-              <div className="flex flex-wrap gap-1.5 mt-auto">
-                {p.stack.map((s) => (
-                  <span key={s} className="text-[10px] font-mono px-2 py-1 rounded bg-surface-2 text-muted-foreground border border-border">{s}</span>
-                ))}
-              </div>
-            </div>
-          </article>
-        ))}
+            </article>
+          );
+        })}
       </div>
     </section>
   );
