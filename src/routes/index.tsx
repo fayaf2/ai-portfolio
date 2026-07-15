@@ -21,7 +21,8 @@ import {
   Building,
   Activity,
   Bot,
-  Layers
+  Layers,
+  BookOpen
 } from "lucide-react";
 
 const fadeInUp: Variants = {
@@ -337,6 +338,7 @@ function Portfolio() {
       <Experience />
       <Expertise />
       <Projects />
+      <Books />
       <BlogsSection />
       <Testimonials />
       <Certs />
@@ -366,6 +368,7 @@ function Nav() {
           <a href="#work" className="hover:text-foreground transition">Work</a>
           <a href="#expertise" className="hover:text-foreground transition">Expertise</a>
           <a href="#projects" className="hover:text-foreground transition">Projects</a>
+          <a href="#books" className="hover:text-foreground transition">Books</a>
           <a href="#blog" className="hover:text-foreground transition">Blog</a>
           <a href="#press" className="hover:text-foreground transition">Press</a>
           <a href="#certs" className="hover:text-foreground transition">Certs</a>
@@ -913,3 +916,59 @@ function Footer() {
     </footer>
   );
 }
+
+function Books() {
+  return (
+    <section id="books" className="py-24 relative max-w-7xl mx-auto px-6 overflow-hidden">
+      <motion.div 
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.2 }}
+        variants={fadeInUp}
+        className="mb-12 md:mb-16"
+      >
+        <div className="font-mono text-xs text-primary mb-4">PUBLICATIONS</div>
+        <h2 className="text-4xl md:text-5xl font-bold mb-4 tracking-tight">Books & Tributes</h2>
+        <p className="text-muted-foreground text-lg max-w-2xl">
+          My published works and reflections detailing my journey in AI and cybersecurity.
+        </p>
+      </motion.div>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <motion.div 
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          variants={fadeInUp}
+          className="group relative p-8 rounded-3xl bg-surface/40 border border-border hover:border-primary/50 transition-colors overflow-hidden"
+        >
+          <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
+          
+          <div className="relative z-10 flex flex-col h-full">
+            <div className="size-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6 text-primary border border-primary/20">
+              <BookOpen className="w-7 h-7" />
+            </div>
+            
+            <h3 className="text-2xl font-bold mb-3 group-hover:text-primary transition-colors text-balance">
+              What an unbelievable tribute to my Career
+            </h3>
+            
+            <p className="text-base text-muted-foreground mb-8 flex-grow">
+              A comprehensive reflection and tribute detailing my journey, milestones, and the pivotal moments that shaped my career in technology, AI, and cybersecurity.
+            </p>
+
+            <a 
+              href="/Fayaz_PM_Career_Tribute_Book.pdf" 
+              target="_blank" 
+              rel="noreferrer"
+              className="inline-flex items-center text-sm font-semibold text-primary hover:text-primary/80 transition-colors"
+            >
+              Read / Download PDF <span className="ml-2">→</span>
+            </a>
+          </div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
