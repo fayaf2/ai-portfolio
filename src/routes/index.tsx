@@ -949,22 +949,20 @@ function Books() {
               <BookOpen className="w-7 h-7" />
             </div>
             
-            <h3 className="text-2xl font-bold mb-3 group-hover:text-primary transition-colors text-balance">
-              What an unbelievable tribute to my Career
+            <h3 className="text-2xl font-bold mb-3 group-hover:text-primary transition-colors text-balance uppercase tracking-tight">
+              Leadership Lessons That Matter When It Counts
             </h3>
             
             <p className="text-base text-muted-foreground mb-8 flex-grow">
-              A comprehensive reflection and tribute detailing my journey, milestones, and the pivotal moments that shaped my career in technology, AI, and cybersecurity.
+              Observations and reflections inspired by the leadership voice of Illyas Kooliyankal.
             </p>
 
-            <a 
-              href="/Fayaz_PM_Career_Tribute_Book.pdf" 
-              target="_blank" 
-              rel="noreferrer"
+            <Link 
+              to="/book" 
               className="inline-flex items-center text-sm font-semibold text-primary hover:text-primary/80 transition-colors"
             >
-              Read / Download PDF <span className="ml-2">→</span>
-            </a>
+              View Details <span className="ml-2">→</span>
+            </Link>
           </div>
         </motion.div>
       </div>
