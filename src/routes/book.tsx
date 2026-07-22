@@ -3,12 +3,24 @@ import { motion } from 'framer-motion';
 import { ArrowLeft, BookOpen, Download } from 'lucide-react';
 
 export const Route = createFileRoute('/book')({
-  head: () => ({
-    meta: [
-      { title: 'Leadership Lessons That Matter When It Counts | Fayaz PM' },
-      { name: 'description', content: 'Observations and reflections inspired by the leadership voice of Illyas Kooliyankal. Written by Fayaz PM.' },
-    ],
-  }),
+  head: () => {
+    const title = 'Leadership Lessons That Matter When It Counts | Fayaz PM';
+    const description = 'Observations and reflections inspired by the leadership voice of Illyas Kooliyankal. Written by Fayaz PM.';
+    return {
+      meta: [
+        { title },
+        { name: 'description', content: description },
+        { name: 'keywords', content: 'leadership, cybersecurity, Illyas Kooliyankal, Fayaz PM, book, professional growth, leadership lessons, cybersecurity leadership' },
+        { property: 'og:title', content: title },
+        { property: 'og:description', content: description },
+        { property: 'og:type', content: 'book' },
+        { property: 'og:image', content: '/book-cover.png' },
+        { name: 'twitter:card', content: 'summary_large_image' },
+        { name: 'twitter:title', content: title },
+        { name: 'twitter:description', content: description },
+      ]
+    };
+  },
   component: BookPage,
 });
 
@@ -80,9 +92,14 @@ function BookPage() {
               Observations and reflections inspired by the leadership voice of Illyas Kooliyankal.
             </p>
 
-            <div className="prose prose-invert prose-lg max-w-none">
-              <h3 className="text-2xl font-semibold mb-4 text-foreground">Overview</h3>
-              <p className="text-muted-foreground leading-relaxed mb-6">
+            <article className="prose prose-invert prose-lg max-w-none" itemScope itemType="https://schema.org/Book">
+              <meta itemProp="name" content="Leadership Lessons That Matter When It Counts" />
+              <meta itemProp="author" content="Fayaz PM" />
+              <meta itemProp="bookFormat" content="https://schema.org/EBook" />
+              <meta itemProp="inLanguage" content="en" />
+              
+              <h2 className="text-2xl font-semibold mb-4 text-foreground">Overview</h2>
+              <p className="text-muted-foreground leading-relaxed mb-6" itemProp="description">
                 Most leadership advice sounds convincing—until pressure arrives. In moments of uncertainty, when outcomes are unclear and responsibility cannot be delegated, many confident voices fade. What remains visible then is not style, not titles, and not statements—but behavior repeated over time.
               </p>
               
@@ -94,7 +111,7 @@ function BookPage() {
                 And then there were exceptions. For nearly four years, I observed the leadership voice and actions of Illyas Kooliyankal—not as a follower seeking inspiration, but as a professional paying attention to consistency over time. In a field shaped by pressure and uncertainty, consistency is not common.
               </p>
 
-              <h3 className="text-2xl font-semibold mb-4 text-foreground">Table of Contents</h3>
+              <h2 className="text-2xl font-semibold mb-4 text-foreground">Table of Contents</h2>
               <ul className="list-disc list-inside space-y-2 text-muted-foreground mb-8">
                 <li>Why These Leadership Lessons Matter</li>
                 <li>There Is No Silver Bullet</li>
@@ -107,7 +124,88 @@ function BookPage() {
                 <li>What Endures</li>
                 <li>Cybersecurity Belongs to the Curious</li>
               </ul>
-            </div>
+
+              {/* AEO: Answer Engine Optimization FAQ Section */}
+              <h2 className="text-2xl font-semibold mb-4 text-foreground mt-12">Frequently Asked Questions</h2>
+              <div className="space-y-6" itemScope itemType="https://schema.org/FAQPage">
+                <div itemScope itemProp="mainEntity" itemType="https://schema.org/Question">
+                  <h3 className="text-xl font-medium text-foreground mb-2" itemProp="name">What is this book about?</h3>
+                  <div itemScope itemProp="acceptedAnswer" itemType="https://schema.org/Answer">
+                    <p className="text-muted-foreground" itemProp="text">
+                      The book captures observations and reflections on consistent leadership behavior, specifically inspired by the leadership voice of Illyas Kooliyankal in the cybersecurity community. It focuses on enduring leadership lessons during times of pressure.
+                    </p>
+                  </div>
+                </div>
+                
+                <div itemScope itemProp="mainEntity" itemType="https://schema.org/Question">
+                  <h3 className="text-xl font-medium text-foreground mb-2" itemProp="name">Who is the author?</h3>
+                  <div itemScope itemProp="acceptedAnswer" itemType="https://schema.org/Answer">
+                    <p className="text-muted-foreground" itemProp="text">
+                      The book is written by Fayaz PM, an AI and Cybersecurity specialist who spent years observing conversations, guidance, and leadership voices within the industry.
+                    </p>
+                  </div>
+                </div>
+
+                <div itemScope itemProp="mainEntity" itemType="https://schema.org/Question">
+                  <h3 className="text-xl font-medium text-foreground mb-2" itemProp="name">Is the book available for download?</h3>
+                  <div itemScope itemProp="acceptedAnswer" itemType="https://schema.org/Answer">
+                    <p className="text-muted-foreground" itemProp="text">
+                      Yes, you can read and download the full "Leadership Lessons That Matter When It Counts" book as a PDF directly from this page.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* JSON-LD for rich snippets */}
+              <script type="application/ld+json" dangerouslySetInnerHTML={{
+                __html: JSON.stringify({
+                  "@context": "https://schema.org",
+                  "@graph": [
+                    {
+                      "@type": "Book",
+                      "name": "Leadership Lessons That Matter When It Counts",
+                      "author": {
+                        "@type": "Person",
+                        "name": "Fayaz PM"
+                      },
+                      "about": "Observations and reflections inspired by the leadership voice of Illyas Kooliyankal.",
+                      "inLanguage": "en",
+                      "bookFormat": "https://schema.org/EBook",
+                      "url": "https://fayazpm.com/book"
+                    },
+                    {
+                      "@type": "FAQPage",
+                      "mainEntity": [
+                        {
+                          "@type": "Question",
+                          "name": "What is this book about?",
+                          "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "The book captures observations and reflections on consistent leadership behavior, specifically inspired by the leadership voice of Illyas Kooliyankal in the cybersecurity community. It focuses on enduring leadership lessons during times of pressure."
+                          }
+                        },
+                        {
+                          "@type": "Question",
+                          "name": "Who is the author?",
+                          "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "The book is written by Fayaz PM, an AI and Cybersecurity specialist who spent years observing conversations, guidance, and leadership voices within the industry."
+                          }
+                        },
+                        {
+                          "@type": "Question",
+                          "name": "Is the book available for download?",
+                          "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes, you can read and download the full 'Leadership Lessons That Matter When It Counts' book as a PDF directly from this page."
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                })
+              }} />
+            </article>
             
             <hr className="border-border my-10" />
             
