@@ -77,8 +77,8 @@ function AISpecialistLandingPage() {
 
           {/* CTA Buttons */}
           <div className="flex flex-wrap items-center gap-4">
-            <a href="#consultation-form" className="px-8 py-4 bg-primary text-primary-foreground font-semibold rounded hover:opacity-90 transition shadow-lg text-sm sm:text-base inline-flex items-center justify-center">
-              Get Free AI Consultation
+            <a href="https://calendly.com/fayazpm4v/30min" target="_blank" rel="noreferrer" className="px-8 py-4 bg-primary text-primary-foreground font-semibold rounded hover:opacity-90 transition shadow-lg text-sm sm:text-base inline-flex items-center justify-center">
+              Book an Appointment
             </a>
             <a href="tel:+918129269317" className="px-8 py-4 border border-border text-foreground font-medium rounded hover:bg-surface/50 transition flex items-center gap-2 text-sm sm:text-base">
               <Phone className="w-4 h-4 text-primary" />

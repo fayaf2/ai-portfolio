@@ -378,10 +378,16 @@ function Nav() {
           <a href="#faq" className="hover:text-foreground transition">FAQ</a>
           <a href="#contact" className="hover:text-foreground transition">Contact</a>
         </nav>
-        <a href="https://www.linkedin.com/in/fayaz-pm/" target="_blank" rel="noreferrer"
-           className="hidden md:block text-sm px-4 py-2 rounded-md bg-primary text-primary-foreground font-medium hover:opacity-90 transition">
-          LinkedIn ↗
-        </a>
+        <div className="hidden md:flex items-center gap-4">
+          <a href="https://calendly.com/fayazpm4v/30min" target="_blank" rel="noreferrer"
+             className="text-sm px-4 py-2 rounded-md border border-primary text-primary font-medium hover:bg-primary/10 transition">
+            Book Meeting
+          </a>
+          <a href="https://www.linkedin.com/in/fayaz-pm/" target="_blank" rel="noreferrer"
+             className="text-sm px-4 py-2 rounded-md bg-primary text-primary-foreground font-medium hover:opacity-90 transition">
+            LinkedIn ↗
+          </a>
+        </div>
       </div>
     </header>
   );
@@ -415,6 +421,15 @@ function Hero() {
           <motion.p variants={fadeInUp} className="mt-8 text-xl md:text-2xl text-muted-foreground max-w-xl">
             Brilliant in AI. Relentless in Impact.
           </motion.p>
+
+          <motion.div variants={fadeInUp} className="mt-8 flex flex-wrap items-center gap-4">
+            <a href="https://calendly.com/fayazpm4v/30min" target="_blank" rel="noreferrer" className="px-8 py-4 bg-primary text-primary-foreground font-semibold rounded hover:opacity-90 transition shadow-lg text-sm sm:text-base inline-flex items-center justify-center">
+              Book an Appointment
+            </a>
+            <a href="#contact" className="px-8 py-4 border border-border text-foreground font-medium rounded hover:bg-surface/50 transition flex items-center gap-2 text-sm sm:text-base">
+              Get in touch
+            </a>
+          </motion.div>
           
           <motion.div variants={fadeInUp} className="mt-14 flex flex-wrap items-center gap-8 font-mono text-sm tracking-widest uppercase text-muted-foreground">
             <span className="flex items-center gap-2"><span className="text-green-500 text-lg">⚙</span> AI INNOVATOR</span>
