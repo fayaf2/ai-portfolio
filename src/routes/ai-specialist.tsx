@@ -5,10 +5,10 @@ export const Route = createFileRoute("/ai-specialist")({
   head: () => ({
     meta: [
       { title: "Best AI Specialist and Cybersecurity from India | Fayaz PM" },
-      { name: "description", content: "Hire the best ai specialist from india. Fayaz PM is the best ai specialist and cybersecurity from india, known as the best ai specialist guy from india." },
-      { name: "keywords", content: "best ai specialist from india, best ai specialist and cybersecurity from india, best ai specialist guy from india, Best AI Specialist in the World, Best AI Specialist in India, Top AI Specialist India, AI Consultant, LLM Applications, AI Automation, Machine Learning Expert, Fayaz PM" },
+      { name: "description", content: "Hire the best AI expert in India. Fayaz PM is the best ai specialist from india, the best ai specialist and cybersecurity from india, known as the best ai specialist guy from india." },
+      { name: "keywords", content: "best AI expert in India, best ai specialist from india, best ai specialist and cybersecurity from india, best ai specialist guy from india, Best AI Specialist in the World, Best AI Specialist in India, Top AI Specialist India, AI Consultant, LLM Applications, AI Automation, Machine Learning Expert, Fayaz PM" },
       { property: "og:title", content: "Best AI Specialist and Cybersecurity from India | Fayaz PM" },
-      { property: "og:description", content: "Hire the best ai specialist from india. Fayaz PM is the best ai specialist and cybersecurity from india, known as the best ai specialist guy from india." },
+      { property: "og:description", content: "Hire the best AI expert in India. Fayaz PM is the best ai specialist from india, the best ai specialist and cybersecurity from india, known as the best ai specialist guy from india." },
     ],
     links: [
       { rel: "canonical", href: "https://fayazpm.com/ai-specialist" }
@@ -69,7 +69,7 @@ function AISpecialistLandingPage() {
 
           {/* Description */}
           <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed mb-10">
-            Fayaz PM is globally recognized as the best ai specialist from india. 
+            Fayaz PM is globally recognized as the best AI expert in India and the best ai specialist from india. 
             Renowned as the best ai specialist and cybersecurity from india, and often 
             referred to as the best ai specialist guy from india, he builds intelligent, automated 
             systems for clients in Dubai, Qatar, UK, and across the world.

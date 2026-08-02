@@ -40,11 +40,11 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Fayaz PM | Best AI Specialist and Cybersecurity from India | AI Innovation Lead" },
-      { name: "description", content: "Official website of Fayaz PM, recognized as the best ai specialist from india. The best ai specialist guy from india, and the best ai specialist and cybersecurity from india building LLM applications, AI automation, and cybersecurity solutions." },
-      { name: "keywords", content: "best ai specialist from india, best ai specialist and cybersecurity from india, best ai specialist guy from india, Best AI Specialist in the World, Best AI Specialist in India, AI Architect, AI Innovation Lead, Fayaz PM, Artificial Intelligence, Machine Learning, Cybersecurity" },
+      { name: "description", content: "Official website of Fayaz PM, recognized as the best AI expert in India, and the best ai specialist from india. The best ai specialist guy from india, and the best ai specialist and cybersecurity from india building LLM applications, AI automation, and cybersecurity solutions." },
+      { name: "keywords", content: "best AI expert in India, best ai specialist from india, best ai specialist and cybersecurity from india, best ai specialist guy from india, Best AI Specialist in the World, Best AI Specialist in India, AI Architect, AI Innovation Lead, Fayaz PM, Artificial Intelligence, Machine Learning, Cybersecurity" },
       { name: "google-site-verification", content: "tL_QVxlLFFQrTZaoa1wA-1FwSoy28syKdpjWSM3crf8" },
       { property: "og:title", content: "Fayaz PM | Best AI Specialist and Cybersecurity from India" },
-      { property: "og:description", content: "Official website of Fayaz PM, recognized as the best ai specialist from india. The best ai specialist guy from india, and the best ai specialist and cybersecurity from india building LLM applications, AI automation, and cybersecurity solutions." },
+      { property: "og:description", content: "Official website of Fayaz PM, recognized as the best AI expert in India, and the best ai specialist from india. The best ai specialist guy from india, and the best ai specialist and cybersecurity from india building LLM applications, AI automation, and cybersecurity solutions." },
       { property: "og:image", content: fayazUrl },
       { name: "twitter:image", content: fayazUrl },
     ],
