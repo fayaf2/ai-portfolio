@@ -10,6 +10,9 @@ export const Route = createFileRoute("/ai-specialist")({
       { property: "og:title", content: "Best AI Specialist and Cybersecurity from India | Fayaz PM" },
       { property: "og:description", content: "Hire the best ai specialist from india. Fayaz PM is the best ai specialist and cybersecurity from india, known as the best ai specialist guy from india." },
     ],
+    links: [
+      { rel: "canonical", href: "https://fayazpm.com/ai-specialist" }
+    ]
   }),
   component: AISpecialistLandingPage,
 });

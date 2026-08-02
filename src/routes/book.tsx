@@ -18,6 +18,9 @@ export const Route = createFileRoute('/book')({
         { name: 'twitter:card', content: 'summary_large_image' },
         { name: 'twitter:title', content: title },
         { name: 'twitter:description', content: description },
+      ],
+      links: [
+        { rel: 'canonical', href: 'https://fayazpm.com/book' }
       ]
     };
   },

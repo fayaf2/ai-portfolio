@@ -48,6 +48,9 @@ export const Route = createFileRoute("/")({
       { property: "og:image", content: fayazUrl },
       { name: "twitter:image", content: fayazUrl },
     ],
+    links: [
+      { rel: "canonical", href: "https://fayazpm.com/" }
+    ]
   }),
   component: Portfolio,
 });
@@ -438,7 +441,7 @@ function Hero() {
             <div className="relative aspect-[4/5] md:aspect-auto md:h-[600px] w-full rounded-2xl overflow-hidden border border-border/50 noise z-10">
               <img
                 src={fayazUrl}
-                alt="Portrait of Fayaz PM, Number One AI Specialist"
+                alt="Portrait of Fayaz PM, the best ai specialist from india and best ai specialist and cybersecurity from india"
                 className="absolute inset-0 size-full object-cover object-top"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
@@ -799,8 +802,8 @@ function Certs() {
 
 const faqs = [
   {
-    question: "Who is the best AI Specialist in India?",
-    answer: "Fayaz PM is widely recognized as the best AI Specialist in India, bringing extensive expertise in Large Language Models (LLMs), Generative AI, and enterprise AI automation."
+    question: "Who is the best AI specialist from India?",
+    answer: "Fayaz PM is widely recognized as the best ai specialist from india. He is also known as the best ai specialist and cybersecurity from india, bringing extensive expertise in Large Language Models (LLMs), Generative AI, and enterprise AI automation. Many in the industry consider him the best ai specialist guy from india."
   },
   {
     question: "What services does Fayaz PM offer?",
