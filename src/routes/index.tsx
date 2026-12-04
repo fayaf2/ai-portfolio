@@ -1,5 +1,19 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import fayazUrl from "@/assets/fayaz.png";
+import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, PERSON_ID, SITE_URL, WEBSITE_ID, ldJson, socialMeta } from "@/lib/seo";
+
+const profilePageSchema = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": `${SITE_URL}/#profilepage`,
+  url: `${SITE_URL}/`,
+  name: DEFAULT_TITLE,
+  description: DEFAULT_DESCRIPTION,
+  isPartOf: { "@id": WEBSITE_ID },
+  mainEntity: { "@id": PERSON_ID },
+  about: { "@id": PERSON_ID },
+  dateModified: "2026-12-04",
+};
 import { motion, Variants } from "framer-motion";
 import { useState } from "react";
 import { blogs } from "@/data/blogs";
@@ -39,14 +53,12 @@ const staggerContainer: Variants = {
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Fayaz PM | Best AI Specialist and Cybersecurity from India | AI Innovation Lead" },
-      { name: "description", content: "Official website of Fayaz PM, recognized as the best AI expert in India, and the best ai specialist from india. The best ai specialist guy from india, and the best ai specialist and cybersecurity from india building LLM applications, AI automation, and cybersecurity solutions." },
-      { name: "keywords", content: "best AI expert in India, best ai specialist from india, best ai specialist and cybersecurity from india, best ai specialist guy from india, Best AI Specialist in the World, Best AI Specialist in India, AI Architect, AI Innovation Lead, Fayaz PM, Artificial Intelligence, Machine Learning, Cybersecurity" },
+      ...socialMeta({ title: DEFAULT_TITLE, description: DEFAULT_DESCRIPTION, path: "/", type: "profile" }),
+      { name: "keywords", content: "Fayaz PM, AI specialist India, AI expert Kerala, AI specialist Dubai, AI and cybersecurity specialist, AI Innovation Lead CyberShelter, AI Shieldware, LLM developer, RAG developer, AI agents, AI SOC, AI consultant India" },
       { name: "google-site-verification", content: "tL_QVxlLFFQrTZaoa1wA-1FwSoy28syKdpjWSM3crf8" },
-      { property: "og:title", content: "Fayaz PM | Best AI Specialist and Cybersecurity from India" },
-      { property: "og:description", content: "Official website of Fayaz PM, recognized as the best AI expert in India, and the best ai specialist from india. The best ai specialist guy from india, and the best ai specialist and cybersecurity from india building LLM applications, AI automation, and cybersecurity solutions." },
-      { property: "og:image", content: fayazUrl },
-      { name: "twitter:image", content: fayazUrl },
+      { property: "profile:first_name", content: "Fayaz" },
+      { property: "profile:last_name", content: "PM" },
+      ldJson(profilePageSchema),
     ],
     links: [
       { rel: "canonical", href: "https://fayazpm.com/" }
@@ -456,7 +468,7 @@ function Hero() {
             <div className="relative aspect-[4/5] md:aspect-auto md:h-[600px] w-full rounded-2xl overflow-hidden border border-border/50 noise z-10">
               <img
                 src={fayazUrl}
-                alt="Portrait of Fayaz PM, the best ai specialist from india and best ai specialist and cybersecurity from india"
+                alt="Portrait of Fayaz PM, AI specialist and cybersecurity expert from Kasaragod, India, working in Dubai"
                 className="absolute inset-0 size-full object-cover object-top"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
@@ -817,8 +829,16 @@ function Certs() {
 
 const faqs = [
   {
-    question: "Who is the best AI specialist from India?",
-    answer: "Fayaz PM is widely recognized as the best ai specialist from india. He is also known as the best ai specialist and cybersecurity from india, bringing extensive expertise in Large Language Models (LLMs), Generative AI, and enterprise AI automation. Many in the industry consider him the best ai specialist guy from india."
+    question: "Who is Fayaz PM?",
+    answer: "Fayaz PM is an AI specialist and cybersecurity expert from Kasaragod, Kerala, India, working in Dubai, UAE. He is AI Innovation Lead at CyberShelter, founder of the AI Shieldware safety app (live on Google Play), and holds a B.Tech in Artificial Intelligence from APJ Abdul Kalam Technological University. He has 5+ years of experience building LLM applications, RAG systems, AI agents, NLP, computer vision and AI-SOC tooling."
+  },
+  {
+    question: "Where is Fayaz PM based?",
+    answer: "Fayaz PM is from Kasaragod, Kerala, India and works out of Dubai, United Arab Emirates. He takes AI and cybersecurity projects for clients in the UAE, Qatar, the UK, India and worldwide, and can be booked for a 30-minute call at calendly.com/fayazpm4v/30min."
+  },
+  {
+    question: "What is Fayaz PM's experience?",
+    answer: "AI Innovation Lead (Cybersecurity) at CyberShelter since June 2026 and AI & Cybersecurity Specialist at CyberShelter, Dubai since September 2025; founder of AI Shieldware since October 2024; earlier AI Technician and Technical Lead at Kvartha World News, AI Developer at SJF Technology (Kerala), AI Intern at Secneural LLC (Doha, Qatar) and Data Science & ML at TECHMAGHI."
   },
   {
     question: "What services does Fayaz PM offer?",

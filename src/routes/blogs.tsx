@@ -2,13 +2,33 @@ import { createFileRoute, Link } from '@tanstack/react-router';
 import { motion } from 'framer-motion';
 import { blogs } from '../data/blogs';
 import { ArrowRight } from 'lucide-react';
+import { PERSON_ID, SITE_URL, ldJson, socialMeta, toIsoDate } from '../lib/seo';
 
 export const Route = createFileRoute('/blogs')({
   head: () => ({
     meta: [
-      { title: 'Blogs | Fayaz PM - AI Specialist' },
-      { name: 'description', content: 'Read the latest articles on Artificial Intelligence, Cybersecurity, Large Language Models, and Autonomous Agents by Fayaz PM.' },
+      ...socialMeta({
+        title: 'AI & Cybersecurity Blog | Fayaz PM',
+        description: 'Articles on Artificial Intelligence, Cybersecurity, Large Language Models, RAG, AI agents and AI in the SOC by Fayaz PM, AI specialist from India working in Dubai.',
+        path: '/blogs',
+      }),
+      ldJson({
+          '@context': 'https://schema.org',
+          '@type': 'Blog',
+          '@id': `${SITE_URL}/blogs#blog`,
+          url: `${SITE_URL}/blogs`,
+          name: 'Fayaz PM — AI & Cybersecurity Blog',
+          author: { '@id': PERSON_ID },
+          publisher: { '@id': PERSON_ID },
+          blogPost: blogs.map((b) => ({
+            '@type': 'BlogPosting',
+            headline: b.title,
+            url: `${SITE_URL}/blog/${b.slug}`,
+            datePublished: toIsoDate(b.date),
+          })),
+      }),
     ],
+    links: [{ rel: 'canonical', href: `${SITE_URL}/blogs` }],
   }),
   component: BlogsPage,
 });

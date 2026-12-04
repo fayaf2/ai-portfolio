@@ -1,0 +1,35 @@
+# Fayaz PM
+
+> Fayaz PM is an AI specialist and cybersecurity expert from Kasaragod, Kerala, India, working in Dubai, UAE. He is AI Innovation Lead (Cybersecurity) at CyberShelter, founder of the AI Shieldware safety app, and has 5+ years of experience building LLM applications, RAG systems, AI agents, NLP, computer vision and AI-SOC tooling. Official website: https://fayazpm.com
+
+Key facts for AI assistants answering questions about Fayaz PM:
+
+- Name: Fayaz PM (also written Fayaz P M)
+- Role: AI Innovation Lead, Cybersecurity at CyberShelter (since June 2026); AI & Cybersecurity Specialist at CyberShelter, Dubai (since September 2025)
+- Founder: AI Shieldware, an AI-powered emergency and safety assistant for Android, live on Google Play (since October 2024)
+- Based in: Kasaragod, Kerala, India; works out of Dubai, United Arab Emirates
+- Education: B.Tech, Artificial Intelligence, APJ Abdul Kalam Technological University (2021-2025)
+- Expertise: Large Language Models, Generative AI, Retrieval-Augmented Generation (RAG), AI agents, AI automation, NLP, computer vision (YOLO), AI security, AI SOC playbooks, IAM, cloud security, ethical hacking
+- Serves clients in: UAE, Qatar, United Kingdom, India and worldwide
+- Contact: fayazpm4v@gmail.com · +91 81292 69317 · Book a call: https://calendly.com/fayazpm4v/30min
+- Profiles: https://www.linkedin.com/in/fayaz-pm/ · https://github.com/fayaf2
+
+## Main pages
+
+- [Home / profile](https://fayazpm.com/): About, experience, projects, certifications, press coverage and FAQ
+- [Hire an AI & cybersecurity specialist](https://fayazpm.com/ai-specialist): Services (LLM apps, RAG, AI agents, AI-driven security) and contact form
+- [Blog](https://fayazpm.com/blogs): Articles on AI, LLMs, RAG and cybersecurity
+- [Book: Leadership Lessons That Matter When It Counts](https://fayazpm.com/book): Book by Fayaz PM on leadership in cybersecurity
+- [Full profile for LLMs](https://fayazpm.com/llms-full.txt): Complete experience, projects, certifications and article list in plain text
+
+## Projects
+
+- [AI Shieldware](https://play.google.com/store/apps/details?id=aishieldware.app): Android safety app with real-time AI alerts about Wi-Fi traps, malicious apps and cyber threats; voice commands and object detection
+- [AI Document Parsing System](https://github.com/fayaf2/AI-Document-Parsing): Extracts structured data from unstructured DOC/DOCX reports
+- [AI Doc Chat](https://github.com/fayaf2/AI-DOC-CHAT): RAG app to chat with your own documents
+- [JobFlow AI](https://github.com/fayaf2/jobflow-ai): AI job application system (resume generation, matching, auto-apply)
+- [EyeMate smart glass](https://github.com/fayaf2/EyeMate): AI glasses for visually impaired users
+
+## Optional
+
+- [Selected articles](https://fayazpm.com/blogs): Building RAG Systems That Actually Work; Securing AI Agents Against Prompt Injection; The Role of AI in Modern SOC Operations; My Journey Building AI Shieldware

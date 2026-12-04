@@ -1,0 +1,93 @@
+# Fayaz PM — full profile
+
+> Fayaz PM is an AI specialist and cybersecurity expert from Kasaragod, Kerala, India, working in Dubai, UAE. AI Innovation Lead (Cybersecurity) at CyberShelter and founder of the AI Shieldware safety app. 5+ years building LLM applications, RAG systems, AI agents, NLP, computer vision and AI-SOC tooling. Official website: https://fayazpm.com
+
+## Summary
+
+AI engineer, cybersecurity specialist and builder. Strong in Python, C++, Java, PHP and MySQL. Builds intelligent systems that bridge AI with real-world applications: voice assistants, document parsers, threat-detection systems, RAG chat apps and smart devices. Runs workshops on cybersecurity, ethical hacking, machine learning and modern AI toolchains for students and professionals, and has led teams under IEDC, IEEE and academic programs.
+
+- Location: Kasaragod, Kerala, India · works out of Dubai, United Arab Emirates
+- Clients: UAE, Qatar, United Kingdom, India and worldwide
+- Contact: fayazpm4v@gmail.com · +91 81292 69317 · https://calendly.com/fayazpm4v/30min
+- LinkedIn: https://www.linkedin.com/in/fayaz-pm/
+- GitHub: https://github.com/fayaf2
+
+## Experience
+
+- Jun 2026 – present: AI Innovation Lead — Cybersecurity, CyberShelter. Leads AI innovation across cybersecurity products: LLMs, automation and threat intelligence in production-grade secure systems.
+- Sep 2025 – present: AI & Cybersecurity Specialist, CyberShelter, Dubai, UAE. IAM, cloud security, AI SOC playbooks.
+- Oct 2024 – present: Founder, AI Shieldware. AI-powered emergency and safety assistant with voice commands, object detection and real-time alerting; live on Google Play.
+- May 2023 – May 2025: AI Technician, Kvartha World News. AI prompting frameworks, automation pipelines and CI/CD for newsroom workflows (summarization, headlines, fact-check assistance).
+- Jan 2023 – Aug 2024: Artificial Intelligence Developer, SJF Technology Pvt. Ltd., Kerala, India. AI voice chat assistant and AI help-desk bot with NLP and speech recognition.
+- Jun 2024 – Jul 2024: AI Intern, Secneural LLC, Doha, Qatar. Automation pipelines and intelligent classification systems.
+- May 2023 – May 2024: Data Science & Machine Learning, TECHMAGHI.
+- May 2023 – Jan 2024: Graphic Designer, Brototype, Bengaluru.
+- Aug 2022 – Feb 2024: Founder, AI Clothing 4U. AI clothing-suggestion product.
+- Sep 2019 – Apr 2023: Technical Lead, Kvartha World News, Kasaragod.
+- 2021: Coordinator / Motivational Speaker, Junior Chamber International. Talks on AI, leadership and cybersecurity.
+
+## Education
+
+- B.Tech, Artificial Intelligence — APJ Abdul Kalam Technological University (Nov 2021 – Apr 2025)
+
+## Skills and technologies
+
+Python, C++, Java, PHP, MySQL, PyTorch, TensorFlow, OpenCV, LangChain, OpenAI, LLMs, NLP, Flask, FastAPI, React, Firebase, Twilio, AWS, GCP, Azure, STM32, Arduino, Raspberry Pi, ethical hacking, IAM, cloud security, Power BI, Figma.
+
+## Services
+
+- Custom LLM applications and AI agents
+- Retrieval-Augmented Generation (RAG) systems
+- AI automation for business workflows
+- AI-driven cybersecurity and AI SOC tooling
+- AI strategy consulting for startups and enterprises
+
+## Projects
+
+- AI Shieldware (Android, Google Play: https://play.google.com/store/apps/details?id=aishieldware.app): real-time AI alerts about Wi-Fi traps, malicious apps and cyber threats; voice commands; object detection. Covered by regional news media.
+- AI Document Parsing System (https://github.com/fayaf2/AI-Document-Parsing): structured data from unstructured DOC/DOCX reports.
+- AI Doc Chat (https://github.com/fayaf2/AI-DOC-CHAT): RAG chat over your own documents.
+- AI Image Generator: text-to-image web UI on DALL·E and Stable Diffusion.
+- Voice Assistant EVA: natural-language desktop assistant.
+- Helping Mode + YOLO (https://github.com/fayaf2/Helping-Mode): voice-triggered real-time object detection for personal safety.
+- AI Voice Chatbot Robo (https://github.com/fayaf2/Voice-Chat-bot-Robo): chatbot replying in a cloned voice.
+- EyeMate smart glass (https://github.com/fayaf2/EyeMate): AI glasses for visually impaired users.
+- Voice Translation in Calls: live translation inside video calls.
+- AI Food Classification (https://github.com/fayaf2/ai-food-classification): food recognition with nutrition suggestions.
+- AI Chatbot Assistant (https://github.com/fayaf2/ai-chatbot/): conversational AI.
+- JobFlow AI (https://github.com/fayaf2/jobflow-ai): resume generation, opportunity matching and auto-apply.
+- Anonymous Article Platform (https://github.com/fayaf2/Secret-Files): anonymous writing for mental health and expression.
+- AI Clothing 4U: AI style detection for clothing suggestions.
+- KEAM Mock Test Platform (https://github.com/fayaf2/keam): mock tests with auto-scoring and analytics.
+- Jarvis Voice AI: voice AI for help-desk automation; covered by local news as a JARVIS-style robot assistant.
+
+## Certifications
+
+AI Security & Governance (Google, 2025); Gemini in Google Drive (Google, 2025); AI Prompting (Dubai Future Foundation, 2025); Google Generative AI (Google, 2024); Large Language Models (Simplilearn, 2024); Machine Learning with Python (IBM / Cognitive Class, 2024); Data Analysis with Python (freeCodeCamp, 2024); AI-Powered Performance Ads (Google Skillshop, 2024); Google Analytics (Google Skillshop, 2024); Power BI (Microsoft, 2024); LearnTube AI & Data Analytics (LearnTube.ai, 2024); Programming in HTML5 / JS / CSS3 (Microsoft); E-Commerce Level 1.1 (Flipkart, 2023).
+
+## Book
+
+- Leadership Lessons That Matter When It Counts (https://fayazpm.com/book): observations and reflections inspired by the leadership voice of Illyas Kooliyankal.
+
+## Articles
+
+- [The Evolution of Large Language Models in 2025](https://fayazpm.com/blog/evolution-of-llms)
+- [Securing AI Agents Against Prompt Injection](https://fayazpm.com/blog/securing-ai-agents)
+- [Real-time Object Detection with YOLOv11](https://fayazpm.com/blog/yolo-object-detection)
+- [Building RAG Systems That Actually Work](https://fayazpm.com/blog/building-rag-systems)
+- [The Role of AI in Modern SOC Operations](https://fayazpm.com/blog/ai-in-soc)
+- [Automated Document Parsing with Gemini 2.0](https://fayazpm.com/blog/document-parsing-gemini)
+- [Deploying AI Models on the Edge](https://fayazpm.com/blog/edge-ai-deployment)
+- [Voice Cloning Ethics and Detection](https://fayazpm.com/blog/voice-cloning-ethics)
+- [Why Python Remains the King of AI](https://fayazpm.com/blog/python-king-of-ai)
+- [Zero-Trust Architecture in the Age of AI](https://fayazpm.com/blog/zero-trust-ai)
+- [Fine-Tuning Open Source LLMs via LoRA](https://fayazpm.com/blog/finetuning-lora)
+- [AI-Powered Accessibility Tools](https://fayazpm.com/blog/ai-accessibility)
+- [Mastering LangChain for Complex Workflows](https://fayazpm.com/blog/mastering-langchain)
+- [The Threat of Adversarial Machine Learning](https://fayazpm.com/blog/adversarial-ml)
+- [Scaling FastAPI for AI Microservices](https://fayazpm.com/blog/fastapi-microservices)
+- [Multimodal AI: Beyond Text](https://fayazpm.com/blog/multimodal-ai)
+- [Protecting PII with NLP Models](https://fayazpm.com/blog/pii-nlp-models)
+- [From Analytics to Predictive AI](https://fayazpm.com/blog/predictive-ai)
+- [The Economics of API-Driven AI](https://fayazpm.com/blog/economics-of-api-ai)
+- [My Journey Building AI Shieldware](https://fayazpm.com/blog/ai-shieldware-journey)

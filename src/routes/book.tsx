@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from '@tanstack/react-router';
 import { motion } from 'framer-motion';
 import { ArrowLeft, BookOpen, Download } from 'lucide-react';
+import { PERSON_ID, SITE_URL, ldJson } from '../lib/seo';
 
 export const Route = createFileRoute('/book')({
   head: () => {
@@ -14,10 +15,25 @@ export const Route = createFileRoute('/book')({
         { property: 'og:title', content: title },
         { property: 'og:description', content: description },
         { property: 'og:type', content: 'book' },
-        { property: 'og:image', content: '/book-cover.png' },
+        { property: 'og:image', content: `${SITE_URL}/book-cover.png` },
+        { property: 'og:url', content: `${SITE_URL}/book` },
         { name: 'twitter:card', content: 'summary_large_image' },
         { name: 'twitter:title', content: title },
         { name: 'twitter:description', content: description },
+        { name: 'twitter:image', content: `${SITE_URL}/book-cover.png` },
+        ldJson({
+            '@context': 'https://schema.org',
+            '@type': 'Book',
+            '@id': `${SITE_URL}/book#book`,
+            name: 'Leadership Lessons That Matter When It Counts',
+            description,
+            url: `${SITE_URL}/book`,
+            image: `${SITE_URL}/book-cover.png`,
+            author: { '@type': 'Person', '@id': PERSON_ID, name: 'Fayaz PM' },
+            about: { '@type': 'Person', name: 'Illyas Kooliyankal' },
+            inLanguage: 'en',
+            bookFormat: 'https://schema.org/EBook',
+        }),
       ],
       links: [
         { rel: 'canonical', href: 'https://fayazpm.com/book' }
@@ -166,9 +182,11 @@ function BookPage() {
                   "@graph": [
                     {
                       "@type": "Book",
+                      "@id": `${SITE_URL}/book#book`,
                       "name": "Leadership Lessons That Matter When It Counts",
                       "author": {
                         "@type": "Person",
+                        "@id": PERSON_ID,
                         "name": "Fayaz PM"
                       },
                       "about": "Observations and reflections inspired by the leadership voice of Illyas Kooliyankal.",

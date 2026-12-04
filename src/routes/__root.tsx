@@ -11,6 +11,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, SITE_NAME, siteGraph, socialMeta } from "../lib/seo";
 
 function NotFoundComponent() {
   return (
@@ -77,20 +78,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Fayaz PM — Best AI Specialist and Cybersecurity from India" },
-      { name: "description", content: "Looking for the best AI expert in India? Fayaz PM is the best ai specialist from india and the best ai specialist and cybersecurity from india. Also known as the best ai specialist guy from india, designing LLM apps and cybersecurity solutions." },
+      ...socialMeta({ title: DEFAULT_TITLE, description: DEFAULT_DESCRIPTION, path: "/" }),
       { name: "author", content: "Fayaz PM" },
-      { property: "og:title", content: "Fayaz PM — Best AI Specialist and Cybersecurity from India" },
-      { property: "og:description", content: "Looking for the best AI expert in India? Fayaz PM is the best ai specialist from india and the best ai specialist and cybersecurity from india. Also known as the best ai specialist guy from india, designing LLM apps and cybersecurity solutions." },
-      { property: "og:type", content: "website" },
+      { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1" },
+      { property: "og:site_name", content: SITE_NAME },
+      { property: "og:locale", content: "en_US" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Fayaz PM — Best AI Specialist and Cybersecurity from India" },
-      { name: "twitter:description", content: "Looking for the best AI expert in India? Fayaz PM is the best ai specialist from india and the best ai specialist and cybersecurity from india. Also known as the best ai specialist guy from india, designing LLM apps and cybersecurity solutions." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/478a5952-22e9-4c8f-a6ac-0f403076ff75/id-preview-6a9f9cff--00f9538f-76fb-4cfd-babe-2e01117da983.lovable.app-1781716298502.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/478a5952-22e9-4c8f-a6ac-0f403076ff75/id-preview-6a9f9cff--00f9538f-76fb-4cfd-babe-2e01117da983.lovable.app-1781716298502.png" },
     ],
     links: [
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+      { rel: "alternate", type: "text/plain", href: "/llms.txt", title: "LLM-readable profile of Fayaz PM" },
+      { rel: "me", href: "https://www.linkedin.com/in/fayaz-pm/" },
+      { rel: "me", href: "https://github.com/fayaf2" },
       { rel: "stylesheet", href: appCss },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
@@ -105,18 +104,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 });
 
 function RootShell({ children }: { children: ReactNode }) {
-  const schemaData = {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Fayaz PM",
-    "jobTitle": "Best AI Specialist and Cybersecurity from India",
-    "description": "Fayaz PM is globally recognized as the best AI expert in India, the best ai specialist from india, and the best ai specialist and cybersecurity from india. Also known as the best ai specialist guy from india, specializing in Large Language Models (LLMs), AI automation, and cybersecurity.",
-    "url": "https://fayaz.pm",
-    "knowsAbout": ["Artificial Intelligence", "Large Language Models", "Cybersecurity", "Machine Learning", "Computer Vision"],
-    "sameAs": [
-      "https://github.com/fayaf2"
-    ]
-  };
+  const schemaData = siteGraph;
 
   return (
     <html lang="en">

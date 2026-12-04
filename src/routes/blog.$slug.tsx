@@ -2,19 +2,45 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { blogs } from "@/data/blogs";
 import { ArrowLeft } from "lucide-react";
 import { motion } from "framer-motion";
+import { PERSON_ID, SITE_URL, absoluteUrl, ldJson, socialMeta, toIsoDate } from "@/lib/seo";
 
 export const Route = createFileRoute("/blog/$slug")({
   head: ({ params }) => {
     const blog = blogs.find((b) => b.slug === params.slug);
-    if (!blog) return { meta: [{ title: "Blog Not Found | Fayaz PM" }] };
+    if (!blog) return { meta: [{ title: "Blog Not Found | Fayaz PM" }, { name: "robots", content: "noindex" }] };
+    const url = `${SITE_URL}/blog/${blog.slug}`;
+    const published = toIsoDate(blog.date);
     return {
       meta: [
-        { title: `${blog.title} | Fayaz PM` },
-        { name: "description", content: blog.summary },
-        { property: "og:title", content: blog.title },
-        { property: "og:description", content: blog.summary },
-        { property: "og:image", content: blog.image },
+        ...socialMeta({
+          title: `${blog.title} | Fayaz PM`,
+          description: blog.summary,
+          path: `/blog/${blog.slug}`,
+          image: blog.image,
+          type: "article",
+        }),
+        { property: "article:published_time", content: published },
+        { property: "article:author", content: `${SITE_URL}/` },
+        { property: "article:section", content: blog.tag },
+        ldJson({
+            "@context": "https://schema.org",
+            "@type": "BlogPosting",
+            "@id": `${url}#article`,
+            mainEntityOfPage: url,
+            url,
+            headline: blog.title,
+            description: blog.summary,
+            image: absoluteUrl(blog.image),
+            datePublished: published,
+            dateModified: published,
+            articleSection: blog.tag,
+            inLanguage: "en",
+            author: { "@type": "Person", "@id": PERSON_ID, name: "Fayaz PM", url: `${SITE_URL}/` },
+            publisher: { "@type": "Person", "@id": PERSON_ID, name: "Fayaz PM" },
+            isPartOf: { "@id": `${SITE_URL}/blogs#blog` },
+        }),
       ],
+      links: [{ rel: "canonical", href: url }],
     };
   },
   component: BlogPost,
